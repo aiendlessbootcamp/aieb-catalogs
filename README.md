@@ -1,24 +1,53 @@
-# LICENCE DU CONTENU PÉDAGOGIQUE AI ENDLESS BOOTCAMP
+# AI Endless Bootcamp - Catalogue Officiel
 
-Copyright (c) 2026, AI Endless Bootcamp. Tous droits réservés.
+Ce dépôt centralise l'ensemble des fiches descriptives des modules de formation, des ateliers pratiques BookCamps, des services aux entreprises et des grilles tarifaires d'AI Endless Bootcamp. Il constitue la source de vérité officielle et partagée pour notre communauté, nos partenaires et nos systèmes automatisés.
 
-AI Endless Bootcamp accorde par la présente une licence personnelle, non exclusive et non transférable pour accéder, consulter et utiliser le Contenu Pédagogique (incluant notamment les notebooks, slides, exemples de code, exercices et documentations) strictly selon les termes de la licence Creative Commons Attribution - Pas d'Utilisation Commerciale - Pas de Modification 4.0 International (CC BY-NC-ND 4.0), telle que modifiée ci-après.
+## Structure Générale du Catalogue
 
-## 1. RESTRICTIONS COMMERCIALES EXPLICITES
+### 1. Grilles Tarifaires (pricing/)
+Nos documents tarifaires officiels mis à disposition en formats Markdown et PDF :
+- Tarification des modules d'ingénierie et de technique
+- Tarification des offres destinées aux entreprises
+- Tarification des programmes dédiés à l'éducation et aux institutions
 
-AI Endless Bootcamp définit expressément les usages suivants comme EXCLUS du cadre de l'« utilisation non commerciale » autorisée :
+### 2. Modules de Formation (modules/)
+Nos parcours d'apprentissage sont structurés en trois piliers fondamentaux :
 
-1. **Revente et Location :** La vente, la concession de licence ou la location de tout ou partie du Contenu Pédagogique, ou d'œuvres dérivées basées sur celui-ci.
-2. **Formations Payantes et Conseil :** L'utilisation ou la référence à ce Contenu Pédagogique pour fournir des formations commerciales, du coaching, des ateliers en entreprise ou du support technique moyennant rémunération.
-3. **Enseignement Institutionnel Payant :** L'utilisation de ce Contenu Pédagogique par une université, un bootcamp, une académie d'entreprise ou tout établissement d'enseignement où des frais de scolarité ou d'inscription sont exigés.
-4. **Formation Interne en Entreprise :** L'utilisation de ce Contenu Pédagogique par une entité commerciale ou à but non lucratif pour la formation professionnelle interne de ses employés.
-5. **Médias Monétisés et Publicité :** La publication de ce Contenu Pédagogique sur des plateformes monétisées, des blogs ou des sites hébergeant de la publicité, des parrainages ou des promotions.
+#### Piliers Techniques (ai-technical)
+- t001-ai-basics : Fondamentaux de l'intelligence artificielle
+- t002-advanced-ai : Intelligence artificielle avancée
+- t003-data-science : Science des données et méthodes analytiques
+- t004-ai-with-tensorflow : Apprentissage automatique avec TensorFlow
+- t005-ai-with-pytorch : Apprentissage profond avec PyTorch
 
-## 2. USAGES AUTORISÉS
+#### Piliers Entreprises (ai-for-enterprises)
+- b001-ai-adoption-for-enterprises : Stratégie d'adoption de l'intelligence artificielle en milieu professionnel
+- b003-ai-for-human-ressources : Optimisation des processus RH par l'intelligence artificielle
+- b004-ai-for-finances : Intelligence artificielle appliquée à la gestion financière et comptable
+- b007-agentic-software-engineering : Transformation de l'ingénierie logicielle par les agents intelligents
 
-- **Apprentissage Personnel :** Les étudiants et développeurs individuels sont libres de forker, cloner et exécuter le contenu pour leur auto-formation et leur montée en compétences personnelle.
-- **Attribution :** Toute référence autorisée doit conserver cette licence et créditer clairement **AI Endless Bootcamp**.
+#### Piliers Éducation (ai-for-education)
+- e001-ai-for-educators : Intégration de l'intelligence artificielle pour les enseignants et formateurs
+- e002-ai-for-learners : Maîtrise des outils d'intelligence artificielle pour les apprenants
 
-## 3. EXCLUSION DE GARANTIE
+### 3. BookCamps et Ateliers Pratiques (workshops/)
+- ws001-everyone-can-cook-ai : Expérience pratique intensive basée sur l'étude de livres techniques et de papiers de recherche de référence
 
-LE CONTENU PÉDAGOGIQUE ET LE CODE SONT FOURNIS « EN L'ÉTAT » ET « SELON DISPONIBILITÉ », SANS GARANTIE D'AUCUNE SORTE, EXPRESSE OU IMPLICITE. EN AUCUN CAS AI ENDLESS BOOTCAMP OU SES AUTEURS NE POURRONT ÊTRE TENUS RESPONSABLES DE TOUTE RÉCLAMATION, DOMMAGE OU AUTRE RESPONSABILITÉ LIÉE À L'UTILISATION DE CE MATÉRIEL.
+### 4. Services aux Entreprises (enterprise-services)
+- es001-integration-audit : Audit complet des capacités d'intégration technologique
+- es002-software-development : Prestations de développement logiciel sur mesure
+- es003-custom-ai-systems : Conception et déploiement de systèmes d'intelligence artificielle personnalisés
+- es004-custom-ai-module : Création de modules de formation spécifiques pour les organisations partenaires
+- es005-educational-material-preparation : Préparation et design de matériel pédagogique de niveau supérieur
+
+### 5. Produits et Merchandising (products)
+- Éléments de visibilité, stickers et goodies officiels de la marque
+
+## Propriété Intellectuelle et Licence
+© 2026 AI Endless Bootcamp. **Tous droits réservés.**
+
+L'ensemble des contenus de ce catalogue (fiches, modules, supports, grilles tarifaires et documents téléchargeables) est la propriété exclusive d'AI Endless Bootcamp. Il n'est distribué sous aucune licence libre ou ouverte, ni sous licence Creative Commons. Son utilisation est régie par la [Licence et conditions d'utilisation](LICENCE.md).
+
+En résumé, les apprenants inscrits disposent d'un droit personnel, non transférable et non commercial de consulter et d'utiliser le contenu pour leur propre apprentissage. Toute copie, publication, revente, utilisation pour former d'autres personnes, formation interne en entreprise ou utilisation pour entraîner un modèle d'IA est interdite sans accord écrit d'AI Endless Bootcamp. Ce résumé ne remplace pas le texte de la licence.
+
+Pour une licence commerciale ou une demande d'autorisation : contact@aiendlessbootcamp.com ou nathanbangwa243@gmail.com.
