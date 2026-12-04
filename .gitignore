@@ -221,3 +221,6 @@ __marimo__/
 
 # Agentic Stuff
 .DS_Store
+
+# DEC-004 : données confidentielles, stockées sur Drive, jamais dans Git
+*-confidential/
