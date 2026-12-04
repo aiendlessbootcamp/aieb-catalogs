@@ -29,6 +29,8 @@ Nos parcours d'apprentissage sont structurés en trois piliers fondamentaux :
 #### Piliers Éducation (ai-for-education)
 - e001-ai-for-educators : Intégration de l'intelligence artificielle pour les enseignants et formateurs
 - e002-ai-for-learners : Maîtrise des outils d'intelligence artificielle pour les apprenants
+- e006-english-for-everyone : Série d'anglais en 6 modules de 20 h (cadre CECR), du niveau A1 au niveau C2
+  - E006A1 English Foundations (A1) · E006A2 Practical Everyday English (A2) · E006B1 Independent English Communication (B1) · E006B2 Professional and Academic English (B2) · E006C1 Executive and Fluent English (C1) · E006C2 English Mastery and Eloquence (C2)
 
 ### 3. BookCamps et Ateliers Pratiques (workshops/)
 - ws001-everyone-can-cook-ai : Expérience pratique intensive basée sur l'étude de livres techniques et de papiers de recherche de référence
@@ -51,3 +53,6 @@ L'ensemble des contenus de ce catalogue (fiches, modules, supports, grilles tari
 En résumé, les apprenants inscrits disposent d'un droit personnel, non transférable et non commercial de consulter et d'utiliser le contenu pour leur propre apprentissage. Toute copie, publication, revente, utilisation pour former d'autres personnes, formation interne en entreprise ou utilisation pour entraîner un modèle d'IA est interdite sans accord écrit d'AI Endless Bootcamp. Ce résumé ne remplace pas le texte de la licence.
 
 Pour une licence commerciale ou une demande d'autorisation : contact@aiendlessbootcamp.com ou nathanbangwa243@gmail.com.
+
+## Pour les agents
+Point d'entrée : [`AGENTS.md`](AGENTS.md). Ce dépôt est la source de vérité de l'offre ; les fiches E006 sont exportées depuis Canva (pages de présentation du module uniquement, sans les cartes de couverture).

@@ -1,0 +1,28 @@
+# aieb-catalogs — Guide des agents
+
+> **Premier fichier à lire** pour tout agent ou toute personne qui travaille dans ce dépôt.
+> Règles communes à toute l'organisation : [`aieb-copilot/AGENTS.md`](../aieb-copilot/AGENTS.md) (ligne directrice). Processus : [`.agents/WORKFLOW.md`](.agents/WORKFLOW.md).
+
+## 1. Rôle du dépôt
+**Catalogue** d'AIEB, source de vérité de l'offre : fiches modules, grilles tarifaires et services.
+
+- **Équipe responsable** : `management` (Nathan Bangwa).
+- **Accès** : voir `aieb-copilot/.agents/config/aieb-teams-and-access.md`.
+
+## 2. Invariants
+Invariants de l'organisation (I1 à I10) : [`aieb-copilot/.agents/context/aieb-organization-invariants.md`](../aieb-copilot/.agents/context/aieb-organization-invariants.md). Propres à ce dépôt : [`.agents/context/aieb-invariants.md`](.agents/context/aieb-invariants.md).
+
+## 3. Où trouver quoi
+| Besoin | Où |
+|---|---|
+| Visuels des modules | `aieb-design` |
+| Ouverture de cohortes | `aieb-operations` |
+
+## 4. Rôle de l'agent
+[`.agents/roles/aieb-catalog-agent.md`](.agents/roles/aieb-catalog-agent.md) : Gardien du catalogue : tient l'offre exacte et cohérente, source de vérité pour tous les dépôts.
+
+## 5. Fin de cycle (obligatoire)
+Avant de passer à autre chose : [`.agents/workflows/aieb-end-of-cycle.md`](.agents/workflows/aieb-end-of-cycle.md).
+
+## 6. Résilience active
+Un agent ne se contente jamais de signaler un problème : **cause**, **correctif**, **prévention**.
