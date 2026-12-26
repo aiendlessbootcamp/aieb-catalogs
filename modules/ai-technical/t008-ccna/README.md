@@ -12,7 +12,7 @@ Série du parcours **AI Technical** qui couvre les trois niveaux de la certifica
 - **Prix :** 120 $ par module, tarif confirmé au groupe le 3 décembre 2026 (suivi commercial, LEAD-015). Paiement en 3 × 40 $, accès après le deuxième versement.
 - **Volume :** 20 h sur 4 semaines, le format des autres modules ; Cisco compte environ 70 h par cours CCNA (travail personnel compris). À confirmer.
 - **Date de la première cohorte :** non fixée.
-- **Fiches PDF :** à mettre en page dans Canva, comme les autres modules ; ce fichier est la source du texte.
+- **Fiches PDF :** les trois fiches (11 pages, même plan que la fiche T001A) sont dans ce dossier, générées depuis les données du site avec `tools/fiche_module.py`. Le QR code mène à la page du module sur le site. Pour les refaire après un changement de texte, voir l'en-tête du script.
 - **Site :** pages des trois modules dans la PR 4 de `aiendlessbootcamp.github.io`.
 
 Source du découpage : portfolio Cisco Networking Academy (octobre 2025) : CCNA Introduction to Networks, Switching, Routing and Wireless Essentials, Enterprise Networking, Security and Automation, environ 70 h chacun.
