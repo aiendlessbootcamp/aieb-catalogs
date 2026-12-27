@@ -320,9 +320,10 @@ Ils restent à l'**École du Numérique**, chaire **IA appliquée aux métiers**
 |---|---|---|
 | Numérique | Nathan | IA et science des données, IA appliquée : Nathan · Ingénierie logicielle agentique : vacante · Réseaux et infrastructures, Cybersécurité : vacantes, candidat suivi Geutan · Cloud et DevOps : vacante, candidat suivi Maurice |
 | Management, Finance et Droit | Direction (Nathan) | Management et Agile : vacante (Nathan anime la série B04-008 ; Practical MBA après son MBA) · Finance et marchés : vacante · Droit des affaires et du numérique : vacante |
-| Arts, Lettres et Langues | Direction (Nathan) | Langues (anglais) : vacante, candidat suivi Augustin |
-| Éducation | Direction (Nathan) | Recherche et mémoires (ES001A) : vacante · IA pour l'éducation : vacante |
-| Mariage | À pourvoir (Nathan porte le cadrage avec Wedaya) | Mariage et vie de couple : à pourvoir |
+| Arts, Lettres et Langues | Direction (Nathan) | Langues (anglais) : vacante, candidat suivi Augustin · Arts visuels, Musique, Humanités : vacantes |
+| Éducation | Direction (Nathan) | Recherche et mémoires (E01-S001A) : vacante · IA pour l'éducation : vacante · Formation des formateurs et mentors : vacante |
+| Écoles candidates (00, 03, 05, 07, 08, 09, 10) | Direction (Nathan) | Toutes vacantes, voir « Les chaires de chaque école » |
+| Mariage | À pourvoir (Nathan porte le cadrage avec Wedaya) | Préparation au mariage, Vie de couple et famille, Restauration et nouveau départ : à pourvoir |
 
 Seule la chaire IA est tenue (par Nathan). Une chaire vacante est **portée par la Direction** : Nathan garde la validation de ses modules et de ses cohortes, sans être nommé responsable. Chaque chaire vacante a un profil vivant ouvert et, quand il existe, un candidat suivi qui avance dans le plan de validation. Un même responsable peut tenir plusieurs chaires s'il a fait la preuve pour chacune.
 
