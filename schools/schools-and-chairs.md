@@ -26,16 +26,16 @@
 |---|---|---|---|---|---|
 | 06 | **École du Numérique** | Voir le détail plus bas : dix spécialités | Ingénieur IA, data scientist, développeur, administrateur réseau, analyste en cybersécurité | T001A à T005B, B001A (refondu en B001A1 à A3), B003A/B, B004A/B, B007A, T008A1 à A3 | Ouverte |
 | 04 | **École du Management, de la Finance et du Droit** | Management et Agile (Agile, gestion de projet, Practical MBA) · Finance et marchés · Droit des affaires et du numérique | Chef de projet, Scrum Master, Product Owner, gestionnaire, analyste financier, juriste | B008A, B008B, B008C1, B008C2 | Série B008 en préparation |
-| 02 | **École des Arts, des Lettres et des Langues** | Langues · Arts visuels (design, photographie, vidéo) · Histoire et patrimoine | Enseignant de langue, interprète, graphiste, photographe, vidéaste | E006A1 à E006C2 | Ouverte (chaire des Langues) |
+| 02 | **École des Arts, des Lettres et des Langues** | Langues · Arts visuels, design et médias · Musique et arts de la scène · Humanités | Enseignant de langue, interprète, graphiste, photographe, vidéaste | E006A1 à E006C2 | Ouverte (chaire des Langues) |
 | 01 | **École de l'Éducation** | IA pour l'éducation · Formation des formateurs et mentors · Recherche et mémoires | Enseignant, formateur, ingénieur pédagogique, directeur de mémoires | E001A, E002 (fiche à écrire), ES001A | À ouvrir |
-| — | **École du Mariage** (école propre à AIEB, proche des domaines 09 et 02) | Mariage et vie de couple | Conseiller conjugal, responsable de pastorale familiale | E008A… (à concevoir, avec Wedaya) | À concevoir |
-| 05 | **École des Sciences et des Mathématiques** | Mathématiques et preuves · Sciences naturelles | Analyste, enseignant de sciences, vulgarisateur | Aucun | Candidate |
-| 03 | **École des Sciences sociales et des Médias** | Communication et journalisme · Économie et politiques publiques · Psychologie | Journaliste, chargé de communication, économiste | Aucun | Candidate |
-| 07 | **École de l'Ingénierie et de la Construction** | Génie mécanique · Bâtiment et matériaux · Énergie | Technicien, ingénieur de maintenance, conducteur de travaux | Aucun | Candidate |
-| 08 | **École de l'Agriculture et de l'Environnement** | Agriculture et élevage · Environnement | Agronome, technicien agricole, gestionnaire de l'environnement | Aucun | Candidate |
-| 09 | **École de la Santé et du Bien-être** | Santé numérique · Travail social et conseil | Agent de santé, travailleur social | Aucun | Candidate |
-| 10 | **École des Services** | Événementiel et hôtellerie (lien avec Wedaya) · Tourisme · Transport et logistique | Organisateur d'événements, logisticien, guide | Aucun | Candidate |
-| 00 | **École des Compétences essentielles** | Compétences numériques de base · Compétences personnelles (prise de parole, organisation) | Toute personne en reconversion ou en premier emploi | Aucun | Candidate |
+| — | **École du Mariage** (école propre à AIEB, proche des domaines 09 et 02) | Préparation au mariage · Vie de couple et famille · Restauration et nouveau départ | Conseiller conjugal, responsable de pastorale familiale | E008A… (à concevoir, avec Wedaya) | À concevoir |
+| 05 | **École des Sciences et des Mathématiques** | Mathématiques et statistiques · Physique et chimie · Sciences de la vie et de l'environnement | Analyste, enseignant de sciences, vulgarisateur | Aucun | Candidate |
+| 03 | **École des Sciences sociales et des Médias** | Économie et politiques publiques · Psychologie et sociologie · Journalisme et communication · Information et archives numériques | Journaliste, chargé de communication, économiste | Aucun | Candidate |
+| 07 | **École de l'Ingénierie et de la Construction** | Génie électrique, énergie et automatisme · Génie mécanique et maintenance · Mines, procédés et transformation · Architecture, bâtiment et génie civil | Technicien, ingénieur de maintenance, conducteur de travaux | Aucun | Candidate |
+| 08 | **École de l'Agriculture et de l'Environnement** | Agriculture et agrobusiness · Forêts et environnement · Pêche et aquaculture · Santé animale | Agronome, technicien agricole, gestionnaire de l'environnement | Aucun | Candidate |
+| 09 | **École de la Santé et du Bien-être** | Santé numérique · Travail social et accompagnement | Agent de santé, travailleur social | Aucun | Candidate |
+| 10 | **École des Services** | Événementiel, hôtellerie et restauration · Tourisme, loisirs et sports · Transport et logistique · Santé et sécurité au travail | Organisateur d'événements, logisticien, guide | Aucun | Candidate |
+| 00 | **École des Compétences essentielles** | Compétences numériques de base · Lecture, écriture et calcul · Compétences personnelles et professionnelles | Toute personne en reconversion ou en premier emploi | Aucun | Candidate |
 
 ES001A rejoint l'École de l'Éducation (chaire Recherche et mémoires) : l'accompagnement de mémoire sert des étudiants de tous les domaines, et c'est la première fonction à offrir aux universités. L'incubateur, plus tard, sera un service transverse.
 
@@ -58,6 +58,97 @@ Domaine CITE-F 06 (technologies de l'information et de la communication). Chaque
 | **Technologies financières** | Développeur fintech, analyste en paiements numériques | Aucun | Paiements numériques, monnaie mobile, finance décentralisée | À pourvoir |
 
 Les compétences numériques de base (bureautique, usage d'internet) vont à l'École des Compétences essentielles.
+
+## Les chaires de chaque école
+Chaque chaire couvre une spécialité, rattachée à un ou plusieurs domaines détaillés de la CITE-F 2013 (codes à 3 ou 4 chiffres). Toutes les chaires sont **vacantes et portées par la Direction**, sauf la chaire IA (Nathan) ; une chaire ne se tient qu'après la preuve du plan de validation. Les séries à créer sont des pistes : chacune attend une demande réelle et un responsable.
+
+### 01 · École de l'Éducation
+| Chaire | Domaine CITE-F | Métiers | Modules aujourd'hui | Séries à créer |
+|---|---|---|---|---|
+| **IA pour l'éducation** | 011 | Enseignant, formateur, ingénieur pédagogique | E001A, E002 (fiche à écrire) | IA pour la classe, pour l'évaluation, pour l'école inclusive |
+| **Formation des formateurs et mentors** | 011 | Formateur, mentor, tuteur | Aucun | Animer un atelier Agile DSR, mentorer un projet (lien avec la boucle de recrutement) |
+| **Recherche et mémoires** | 011 | Directeur de mémoires, chercheur, étudiant en fin de cycle | E01-S001A | Méthodologie DSR, rédaction scientifique, soutenance |
+
+### 02 · École des Arts, des Lettres et des Langues
+| Chaire | Domaine CITE-F | Métiers | Modules aujourd'hui | Séries à créer |
+|---|---|---|---|---|
+| **Langues** | 0231, 0232 | Enseignant de langue, interprète, traducteur | E02-006A1 à C2 (anglais) | Français professionnel, swahili, lingala, préparation aux examens |
+| **Arts visuels, design et médias** | 0211, 0212, 0213 | Graphiste, photographe, vidéaste, designer de mode | Aucun | Design graphique, vidéo, IA générative pour la création |
+| **Musique et arts de la scène** | 0215 | Musicien, technicien du son, comédien | Aucun | Production musicale, son et voix (dont voix de synthèse) |
+| **Humanités : histoire, philosophie, religion** | 0221, 0222, 0223 | Enseignant, guide du patrimoine, responsable d'église | Aucun | Éthique de l'IA, histoire et patrimoine du Congo |
+
+### 03 · École des Sciences sociales et des Médias
+| Chaire | Domaine CITE-F | Métiers | Modules aujourd'hui | Séries à créer |
+|---|---|---|---|---|
+| **Économie et politiques publiques** | 0311, 0312 | Économiste, chargé d'études, agent public | Aucun | Économie appliquée avec les données, évaluation de projets publics |
+| **Psychologie et sociologie** | 0313, 0314 | Chargé d'enquêtes, chercheur social | Aucun | Enquêtes de terrain, analyse qualitative avec l'IA |
+| **Journalisme et communication** | 0321 | Journaliste, chargé de communication, créateur de contenu | Aucun | Journalisme de données, communication d'organisation |
+| **Information et archives numériques** | 0322 | Documentaliste, archiviste, gestionnaire de bibliothèque | Aucun | Archivage numérique, gestion des connaissances |
+
+### 04 · École du Management, de la Finance et du Droit
+| Chaire | Domaine CITE-F | Métiers | Modules aujourd'hui | Séries à créer |
+|---|---|---|---|---|
+| **Management et Agile** | 0413, 0414, 0417 | Chef de projet, Scrum Master, Product Owner, manager, responsable marketing | B04-008A, B04-008B (fiches écrites), B04-008C1, C2 | Practical MBA (après le MBA de Nathan), marketing et ventes |
+| **Finance et marchés** | 0411, 0412 | Comptable, analyste financier, gestionnaire de banque ou d'assurance | Aucun (B06-004A/B, IA pour la finance, sont empruntés au Numérique) | Comptabilité et fiscalité pratiques, finance d'entreprise |
+| **Droit des affaires et du numérique** | 0421 | Juriste d'entreprise, conseiller en conformité | Aucun | Droit des sociétés OHADA, protection des données, droit de l'IA |
+
+### 05 · École des Sciences et des Mathématiques
+| Chaire | Domaine CITE-F | Métiers | Modules aujourd'hui | Séries à créer |
+|---|---|---|---|---|
+| **Mathématiques et statistiques** | 054 | Statisticien, analyste, enseignant de mathématiques | Aucun | Mathématiques pour l'IA, statistiques appliquées, preuves formelles (Lean) |
+| **Physique et chimie** | 053 | Technicien de laboratoire, enseignant de sciences | Aucun | Physique et chimie par la simulation |
+| **Sciences de la vie et de l'environnement** | 051, 052 | Biologiste, technicien de l'environnement | Aucun | Bio-informatique, suivi environnemental par les données |
+
+### 06 · École du Numérique
+Voir « Les spécialités de l'École du Numérique » : dix chaires.
+
+### 07 · École de l'Ingénierie et de la Construction
+| Chaire | Domaine CITE-F | Métiers | Modules aujourd'hui | Séries à créer |
+|---|---|---|---|---|
+| **Génie électrique, énergie et automatisme** | 0713, 0714 | Électricien, technicien en énergie solaire, automaticien | Aucun | Énergie solaire, automates et capteurs |
+| **Génie mécanique et maintenance** | 0715, 0716 | Technicien de maintenance, mécanicien | B04-008C2 (Agile pour le génie mécanique, emprunté) | Maintenance prédictive avec l'IA, conception mécanique |
+| **Mines, procédés et transformation** | 0711, 0721 à 0724 | Technicien des mines, agent de transformation | Aucun | Mines et données (Katanga), agroalimentaire et matériaux |
+| **Architecture, bâtiment et génie civil** | 0731, 0732 | Conducteur de travaux, dessinateur, technicien du bâtiment | Aucun | Métré et devis, modélisation du bâtiment |
+
+### 08 · École de l'Agriculture et de l'Environnement
+| Chaire | Domaine CITE-F | Métiers | Modules aujourd'hui | Séries à créer |
+|---|---|---|---|---|
+| **Agriculture et agrobusiness** | 0811, 0812 | Agronome, exploitant, technicien agricole | Aucun | Agriculture de précision, gestion d'une exploitation |
+| **Forêts et environnement** | 0821 | Gestionnaire forestier, agent de l'environnement | Aucun | Suivi des forêts par satellite, carbone |
+| **Pêche et aquaculture** | 0831 | Pisciculteur, technicien de la pêche | Aucun | Aquaculture pratique |
+| **Santé animale** | 0841 | Auxiliaire d'élevage | Aucun | Seulement avec un partenaire vétérinaire agréé |
+
+### 09 · École de la Santé et du Bien-être
+AIEB ne forme à **aucun acte de soin** : médecine, soins infirmiers et pharmacie demandent des écoles agréées. L'école forme les professionnels de santé et du social aux outils et à l'organisation.
+
+| Chaire | Domaine CITE-F | Métiers | Modules aujourd'hui | Séries à créer |
+|---|---|---|---|---|
+| **Santé numérique** | 091 | Gestionnaire de structure de santé, agent de santé communautaire, data manager de santé | Aucun | Dossier patient et données de santé, IA pour l'organisation des soins |
+| **Travail social et accompagnement** | 0921, 0922, 0923 | Travailleur social, éducateur, conseiller | Aucun | Accompagnement des personnes âgées, de la jeunesse, conseil |
+
+### 10 · École des Services
+| Chaire | Domaine CITE-F | Métiers | Modules aujourd'hui | Séries à créer |
+|---|---|---|---|---|
+| **Événementiel, hôtellerie et restauration** | 1013 | Organisateur d'événements, gérant d'hôtel ou de restaurant | Aucun | Organisation d'événements (lien avec Wedaya), gestion hôtelière |
+| **Tourisme, loisirs et sports** | 1014, 1015 | Guide, agent de voyage, coach sportif | Aucun | Tourisme au Katanga, gestion d'un club |
+| **Transport et logistique** | 1041 | Logisticien, gestionnaire de flotte, transitaire | Aucun | Logistique et chaîne d'approvisionnement avec les données |
+| **Santé et sécurité au travail** | 1022, 1032 | Responsable HSE, agent de sécurité | Aucun | HSE dans les mines et le bâtiment |
+
+### 00 · École des Compétences essentielles
+| Chaire | Domaine CITE-F | Métiers | Modules aujourd'hui | Séries à créer |
+|---|---|---|---|---|
+| **Compétences numériques de base** | 001 | Toute personne qui débute | Aucun | Bureautique, internet, premiers pas avec l'IA |
+| **Lecture, écriture et calcul** | 002 | Adultes en reprise d'études | Aucun | Remise à niveau |
+| **Compétences personnelles et professionnelles** | 003 | Personne en premier emploi ou en reconversion | Aucun | Prise de parole, organisation, recherche d'emploi |
+
+### 20 · École du Mariage (propre à AIEB)
+Programme par public, repris de l'offre Wedaya (catégorie Éducation, série E20-008).
+
+| Chaire | Métiers | Modules aujourd'hui | Séries à créer |
+|---|---|---|---|
+| **Préparation au mariage** | Conseiller conjugal, responsable de pastorale familiale | Aucun | Célibataires, fiancés |
+| **Vie de couple et famille** | Conseiller conjugal, médiateur familial | Aucun | Couples, mariés, parents |
+| **Restauration et nouveau départ** | Conseiller, accompagnateur | Aucun | Personnes séparées ou divorcées |
 
 ## Les catégories
 La lettre du code reste la clé du prix. On garde les catégories existantes et on en ajoute une par grand domaine nouveau, quand l'école ouvre :
