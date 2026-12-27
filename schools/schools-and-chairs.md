@@ -298,12 +298,23 @@ Les numéros de série actuels sont gardés pour que l'équipe et les anciens ap
 | ES001A | Accompagnement de mémoire | E01-S001A |
 | BWS001 | Everyone Can Cook AI | B06-P001A (École du Numérique, confirmée par Nathan) |
 
-**Mise en place** : la plateforme porte les nouveaux codes dès son lancement ; le site, la boutique Fondeka et les formulaires Tally gardent les anciens codes comme alias jusqu'à la fin de leur usage. Aucun certificat déjà délivré ne change.
+**Mise en place** : les formulaires Tally portent les nouveaux codes depuis le 28 décembre 2026, et le site les affiche dès la fusion de sa PR #5. La plateforme les porte dès son lancement ; la boutique Fondeka garde les anciens codes jusqu'à la fin de son usage. Aucun certificat déjà délivré ne change.
+
+### Adresses web (slugs)
+
+Décision de Nathan (28 décembre 2026) : chaque page de module, sur le site comme sur la plateforme, a une adresse parlante pour les moteurs de recherche.
+
+- **Forme** : le code public en minuscules, puis le titre anglais, en lettres a-z, chiffres et tirets. Exemple : `e02-006b1-independent-english-communication-cefr-b1`.
+- **Registre** : tous les slugs sont dans un fichier JSON rangé par identifiant fixe du module (`data/slugs.json` du site). On ne les change que par une PR.
+- **Changement** : l'ancien slug reste dans la liste `anciens` et devient une redirection, pour que les liens déjà partagés, les QR codes et les formulaires restent valables.
+- **Plateforme** : elle reprend le même registre plutôt que d'en créer un second.
+
 ## Veille
 - **École de l'Éducation** : suivre les travaux du Levitt Lab sur l'avenir de l'éducation. La vidéo citée par Nathan semble être la conversation entre l'économiste Steve Levitt et Ben Gomes, technologue en chef de Google pour l'éducation ; à confirmer en la regardant.
 
 ## Ce que la plateforme doit prévoir
 - Les entités **École** (rattachée à un domaine CITE-F, nom traduit), **Chaire**, **Parcours métier** et **Module** ; un module porte son école, sa chaire et sa catégorie, et son prix suit la catégorie.
+- Les **slugs** des pages, repris du registre JSON du site, avec les redirections des anciens slugs.
 - Une table des **catégories** qui s'étend sans changer le code, l'**identifiant interne immuable** de chaque module, son **code public** selon la nomenclature, ses **versions**, et des **alias de codes** pour les anciens codes.
 - Les rôles de **responsable d'école**, de **responsable de chaire** et le **conseil académique** dans la matrice de validation (tableau « Qui valide quoi »), avec le cloisonnement aieb-classroom et aieb-office pour une même personne qui est apprenant et responsable.
 - La **boucle de recrutement** : profils vivants par chaire, tests par rôle, vivier d'alumni et de mentors, preuve financière avant nomination.
