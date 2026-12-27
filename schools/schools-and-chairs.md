@@ -8,6 +8,7 @@
 - Les **catégories** peuvent être étendues au-delà de T, B, E et ES si c'est utile.
 - **Une chaire ne se donne pas, elle s'assume après une preuve** (28 décembre 2026). Nathan tient la chaire IA ; les autres chaires restent vacantes tant qu'aucun candidat n'a fait sa preuve (voir « Le plan de validation des compétences »).
 - **Candidats suivis par Nathan** : Augustin Bakari pour les **Langues (anglais)** ; Geutan pour les **Réseaux** et la **cybersécurité** ; Maurice pour **Cloud et DevOps**. Geutan et Maurice viennent tous deux de la faculté des sciences informatiques de l'UDBL.
+- **Management, finance et droit restent une seule école** (domaine 04 de la CITE-F, d'où le code B04), avec **trois chaires** : Management et Agile, Finance et marchés, Droit des affaires et du numérique (28 décembre 2026).
 - L'École de l'Éducation fait une **veille sur le Levitt Lab**, à partir de sa conversation avec le responsable de l'éducation de Google que Nathan a aimée ([vidéo](https://youtu.be/U-7THjkQdbg)).
 - Les chaires et les mentors sont des **praticiens avérés** (GDE, master, instructeur Cisco agréé, doctorat…), avec des contenus fondés sur la recherche, en vue de l'agrément du ministère de l'Enseignement supérieur (fil de la plateforme, même jour).
 
@@ -24,7 +25,7 @@
 | Domaine CITE-F | École | Chaires (spécialités) | Exemples de métiers | Modules aujourd'hui | État |
 |---|---|---|---|---|---|
 | 06 | **École du Numérique** | Voir le détail plus bas : dix spécialités | Ingénieur IA, data scientist, développeur, administrateur réseau, analyste en cybersécurité | T001A à T005B, B001A (refondu en B001A1 à A3), B003A/B, B004A/B, B007A, T008A1 à A3 | Ouverte |
-| 04 | **École du Management, de la Finance et du Droit** | Agile et gestion de projet · Practical MBA · Finance et marchés · Droit des affaires et du numérique | Chef de projet, Scrum Master, Product Owner, gestionnaire, analyste financier, juriste | B008A, B008B, B008C1, B008C2 | Série B008 en préparation |
+| 04 | **École du Management, de la Finance et du Droit** | Management et Agile (Agile, gestion de projet, Practical MBA) · Finance et marchés · Droit des affaires et du numérique | Chef de projet, Scrum Master, Product Owner, gestionnaire, analyste financier, juriste | B008A, B008B, B008C1, B008C2 | Série B008 en préparation |
 | 02 | **École des Arts, des Lettres et des Langues** | Langues · Arts visuels (design, photographie, vidéo) · Histoire et patrimoine | Enseignant de langue, interprète, graphiste, photographe, vidéaste | E006A1 à E006C2 | Ouverte (chaire des Langues) |
 | 01 | **École de l'Éducation** | IA pour l'éducation · Formation des formateurs et mentors · Recherche et mémoires | Enseignant, formateur, ingénieur pédagogique, directeur de mémoires | E001A, E002 (fiche à écrire), ES001A | À ouvrir |
 | — | **École du Mariage** (école propre à AIEB, proche des domaines 09 et 02) | Mariage et vie de couple | Conseiller conjugal, responsable de pastorale familiale | E008A… (à concevoir, avec Wedaya) | À concevoir |
@@ -227,7 +228,7 @@ Ils restent à l'**École du Numérique**, chaire **IA appliquée aux métiers**
 | École | Responsable d'école | Chaires et responsables |
 |---|---|---|
 | Numérique | Nathan | IA et science des données, IA appliquée : Nathan · Ingénierie logicielle agentique : vacante · Réseaux et infrastructures, Cybersécurité : vacantes, candidat suivi Geutan · Cloud et DevOps : vacante, candidat suivi Maurice |
-| Management, Finance et Droit | Direction (Nathan) | Agile et gestion de projet : vacante · Practical MBA : vacante (Nathan, après son MBA) |
+| Management, Finance et Droit | Direction (Nathan) | Management et Agile : vacante (Nathan anime la série B04-008 ; Practical MBA après son MBA) · Finance et marchés : vacante · Droit des affaires et du numérique : vacante |
 | Arts, Lettres et Langues | Direction (Nathan) | Langues (anglais) : vacante, candidat suivi Augustin |
 | Éducation | Direction (Nathan) | Recherche et mémoires (ES001A) : vacante · IA pour l'éducation : vacante |
 | Mariage | À pourvoir (Nathan porte le cadrage avec Wedaya) | Mariage et vie de couple : à pourvoir |
