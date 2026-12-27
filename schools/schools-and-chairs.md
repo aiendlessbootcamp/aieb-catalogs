@@ -65,7 +65,7 @@ Chaque chaire couvre une spécialité, rattachée à un ou plusieurs domaines d�
 ### 01 · École de l'Éducation
 | Chaire | Domaine CITE-F | Métiers | Modules aujourd'hui | Séries à créer |
 |---|---|---|---|---|
-| **IA pour l'éducation** | 011 | Enseignant, formateur, ingénieur pédagogique | E001A, E002 (fiche à écrire) | IA pour la classe, pour l'évaluation, pour l'école inclusive |
+| **IA pour l'éducation** | 011 | Enseignant, formateur, ingénieur pédagogique | E01-001A, E01-002A (fiche à écrire) | IA pour la classe, pour l'évaluation, pour l'école inclusive |
 | **Formation des formateurs et mentors** | 011 | Formateur, mentor, tuteur | Aucun | Animer un atelier Agile DSR, mentorer un projet (lien avec la boucle de recrutement) |
 | **Recherche et mémoires** | 011 | Directeur de mémoires, chercheur, étudiant en fin de cycle | E01-S001A | Méthodologie DSR, rédaction scientifique, soutenance |
 
@@ -106,7 +106,7 @@ Voir « Les spécialités de l'École du Numérique » : dix chaires.
 | Chaire | Domaine CITE-F | Métiers | Modules aujourd'hui | Séries à créer |
 |---|---|---|---|---|
 | **Génie électrique, énergie et automatisme** | 0713, 0714 | Électricien, technicien en énergie solaire, automaticien | Aucun | Énergie solaire, automates et capteurs |
-| **Génie mécanique et maintenance** | 0715, 0716 | Technicien de maintenance, mécanicien | B04-008C2 (Agile pour le génie mécanique, emprunté) | Maintenance prédictive avec l'IA, conception mécanique |
+| **Génie mécanique et maintenance** | 0715, 0716 | Technicien de maintenance, mécanicien | Aucun | Maintenance prédictive avec l'IA, conception mécanique |
 | **Mines, procédés et transformation** | 0711, 0721 à 0724 | Technicien des mines, agent de transformation | Aucun | Mines et données (Katanga), agroalimentaire et matériaux |
 | **Architecture, bâtiment et génie civil** | 0731, 0732 | Conducteur de travaux, dessinateur, technicien du bâtiment | Aucun | Métré et devis, modélisation du bâtiment |
 
@@ -142,7 +142,7 @@ AIEB ne forme à **aucun acte de soin** : médecine, soins infirmiers et pharmac
 | **Compétences personnelles et professionnelles** | 003 | Personne en premier emploi ou en reconversion | Aucun | Prise de parole, organisation, recherche d'emploi |
 
 ### 20 · École du Mariage (propre à AIEB)
-Programme par public, repris de l'offre Wedaya (catégorie Éducation, série E20-008).
+Programme par public, à concevoir avec Wedaya (catégorie Éducation, série E20-008).
 
 | Chaire | Métiers | Modules aujourd'hui | Séries à créer |
 |---|---|---|---|
