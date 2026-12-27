@@ -7,6 +7,7 @@
 - Une école peut avoir **plusieurs chaires** : une chaire par spécialité, c'est-à-dire par série de modules ou par groupe de séries proches.
 - Les **catégories** peuvent être étendues au-delà de T, B, E et ES si c'est utile.
 - **Augustin Bakari** tient la chaire des **Langues (anglais)**. **Geutan** tient la chaire des **Réseaux**, et se spécialise aussi en cybersécurité.
+- **Maurice** tient la chaire **Cloud et DevOps** (décision du 28 décembre 2026). Geutan et Maurice viennent tous deux de la faculté des sciences informatiques de l'UDBL.
 - L'École de l'Éducation fait une **veille sur le Levitt Lab**, à partir de sa conversation avec le responsable de l'éducation de Google que Nathan a aimée ([vidéo](https://youtu.be/U-7THjkQdbg)).
 - Les chaires et les mentors sont des **praticiens avérés** (GDE, master, instructeur Cisco agréé, doctorat…), avec des contenus fondés sur la recherche, en vue de l'agrément du ministère de l'Enseignement supérieur (fil de la plateforme, même jour).
 
@@ -49,7 +50,7 @@ Domaine CITE-F 06 (technologies de l'information et de la communication). Chaque
 | **Ingénierie logicielle agentique** | Développeur, ingénieur logiciel, architecte | B007A | Développement Web et mobile, méthodes formelles et preuves (TLA+, Lean) | Nathan (intérim) |
 | **Réseaux et infrastructures** | Administrateur réseau, ingénieur réseau | T008A1 à T008A3 | CCNP (T008B) | Geutan |
 | **Cybersécurité** | Analyste SOC, pentesteur, auditeur sécurité | Aucun | Fondamentaux de la cybersécurité, sécurité par conception, preuves de sécurité | Geutan (avec les Réseaux au départ) |
-| **Cloud et DevOps** | Ingénieur cloud, ingénieur DevOps, SRE | Aucun | Cloud (Google Cloud, AWS), conteneurs et CI/CD | À pourvoir |
+| **Cloud et DevOps** | Ingénieur cloud, ingénieur DevOps, SRE | Aucun | Cloud (Google Cloud, AWS), conteneurs et CI/CD | Maurice |
 | **Ingénierie des données** | Ingénieur des données, administrateur de bases de données, analyste BI | Aucun | Bases de données, pipelines de données, tableaux de bord | À pourvoir |
 | **Produit numérique et expérience utilisateur** | Product manager, designer UX/UI | Aucun | Conception d'interfaces, Agentic UX | À pourvoir |
 | **Systèmes embarqués, objets connectés et robotique** | Technicien IoT, roboticien | Aucun | Objets connectés, robotique (en lien avec l'Ingénierie) | À pourvoir |
@@ -180,7 +181,7 @@ Mêmes repères que le document d'architecture de la plateforme, complétés pou
 | Mariage | Expérience reconnue de l'accompagnement des couples (pastorale, conseil conjugal), adhésion à la vision de l'école, définie avec Wedaya, discrétion absolue |
 | Écoles candidates | Le socle commun, plus un professionnel en exercice du métier visé, avec des réalisations vérifiables |
 
-Pour Augustin et Geutan, nommés par Nathan, on rassemble leurs titres dans leur dossier du personnel ; ce qui manque au repère devient un objectif de développement daté, pas un frein à leur nomination. Geutan est aussi inscrit à l'accompagnement ES001A : ses deux rôles restent séparés dans la plateforme (aieb-classroom pour l'apprenant, aieb-office pour la chaire).
+Pour Augustin, Geutan et Maurice, nommés par Nathan, on rassemble leurs titres dans leur dossier du personnel ; ce qui manque au repère devient un objectif de développement daté, pas un frein à leur nomination. Geutan est aussi inscrit à l'accompagnement ES001A : ses deux rôles restent séparés dans la plateforme (aieb-classroom pour l'apprenant, aieb-office pour la chaire).
 
 ## Les réponses aux six points à discuter (propositions)
 
@@ -208,7 +209,7 @@ Ils restent à l'**École du Numérique**, chaire **IA appliquée aux métiers**
 ### 3. Qui tient chaque école et chaque chaire
 | École | Responsable d'école | Chaires et responsables |
 |---|---|---|
-| Numérique | Nathan | IA et science des données, IA appliquée, Ingénierie logicielle agentique : Nathan · Réseaux et infrastructures, Cybersécurité : Geutan |
+| Numérique | Nathan | IA et science des données, IA appliquée, Ingénierie logicielle agentique : Nathan · Réseaux et infrastructures, Cybersécurité : Geutan · Cloud et DevOps : Maurice |
 | Management, Finance et Droit | Nathan (intérim) | Agile et gestion de projet : Nathan · Practical MBA : Nathan (après son MBA) |
 | Arts, Lettres et Langues | Augustin (intérim, à confirmer) | Langues (anglais) : Augustin |
 | Éducation | Nathan (intérim) | Recherche et mémoires (ES001A) : Nathan · IA pour l'éducation : à pourvoir |
