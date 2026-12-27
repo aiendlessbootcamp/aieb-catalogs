@@ -1,6 +1,6 @@
 # Les écoles d'AIEB, leurs chaires et leurs modules
 
-> Proposition v0.5 du 28 décembre 2026, à finaliser avec Nathan, puis à passer au fil de la plateforme pour la fin de sa conception. Demandes de Nathan du 27 décembre 2026 : organiser les écoles avec leurs chaires et leurs modules ; proposer l'organisation d'ensemble et les profils pour tenir une chaire ; couvrir l'ensemble des connaissances avec une approche pratique et un apprentissage par métier ; puis des propositions cohérentes sur les six points à discuter, les catégories élargies, plusieurs chaires par école, la boucle de recrutement et les spécialités de l'École du Numérique.
+> Proposition v0.6 du 28 décembre 2026, à finaliser avec Nathan, puis à passer au fil de la plateforme pour la fin de sa conception. Demandes de Nathan du 27 décembre 2026 : organiser les écoles avec leurs chaires et leurs modules ; proposer l'organisation d'ensemble et les profils pour tenir une chaire ; couvrir l'ensemble des connaissances avec une approche pratique et un apprentissage par métier ; puis des propositions cohérentes sur les six points à discuter, les catégories élargies, plusieurs chaires par école, la boucle de recrutement et les spécialités de l'École du Numérique.
 > Idée d'origine : IDEA-20261216-0054-14. Chantier lié : [AIEB-CAT-001](../backlog/catalog-redesign-agile-dsr.md). Aucun prix ni aucune date ne change tant que Nathan n'a pas validé.
 
 ## Ce qui est décidé par Nathan (27 décembre 2026)
@@ -26,7 +26,7 @@
 | 06 | **École du Numérique** | Voir le détail plus bas : dix spécialités | Ingénieur IA, data scientist, développeur, administrateur réseau, analyste en cybersécurité | T001A à T005B, B001A (refondu en B001A1 à A3), B003A/B, B004A/B, B007A, T008A1 à A3 | Ouverte |
 | 04 | **École du Management, de la Finance et du Droit** | Agile et gestion de projet · Practical MBA · Finance et marchés · Droit des affaires et du numérique | Chef de projet, Scrum Master, Product Owner, gestionnaire, analyste financier, juriste | B008A, B008B, B008C1, B008C2 | Série B008 en préparation |
 | 02 | **École des Arts, des Lettres et des Langues** | Langues · Arts visuels (design, photographie, vidéo) · Histoire et patrimoine | Enseignant de langue, interprète, graphiste, photographe, vidéaste | E006A1 à E006C2 | Ouverte (chaire des Langues) |
-| 01 | **École de l'Éducation** | IA pour l'éducation · Formation des formateurs et mentors · Recherche et mémoires | Enseignant, formateur, ingénieur pédagogique, directeur de mémoires | E001A, E002A (fiches à écrire), ES001A | À ouvrir |
+| 01 | **École de l'Éducation** | IA pour l'éducation · Formation des formateurs et mentors · Recherche et mémoires | Enseignant, formateur, ingénieur pédagogique, directeur de mémoires | E001A, E002 (fiche à écrire), ES001A | À ouvrir |
 | — | **École du Mariage** (école propre à AIEB, proche des domaines 09 et 02) | Mariage et vie de couple | Conseiller conjugal, responsable de pastorale familiale | E008A… (à concevoir, avec Wedaya) | À concevoir |
 | 05 | **École des Sciences et des Mathématiques** | Mathématiques et preuves · Sciences naturelles | Analyste, enseignant de sciences, vulgarisateur | Aucun | Candidate |
 | 03 | **École des Sciences sociales et des Médias** | Communication et journalisme · Économie et politiques publiques · Psychologie | Journaliste, chargé de communication, économiste | Aucun | Candidate |
@@ -45,7 +45,7 @@ Domaine CITE-F 06 (technologies de l'information et de la communication). Chaque
 
 | Spécialité (chaire) | Exemples de métiers | Modules aujourd'hui | Séries à créer | Responsable |
 |---|---|---|---|---|
-| **IA et science des données** | Ingénieur en apprentissage automatique, data scientist, chercheur en IA | T001A, T002A, T003A, T004A, T004B, T005A, T005B | Vision par ordinateur, traitement du langage, IA générative | Nathan |
+| **IA et science des données** | Ingénieur en apprentissage automatique, data scientist, chercheur en IA | T001A, T002, T003, T004A, T004B, T005A, T005B | Vision par ordinateur, traitement du langage, IA générative | Nathan |
 | **IA appliquée aux métiers** | Responsable de la transformation par l'IA, analyste métier | B001A (B001A1 à A3), B003A, B003B, B004A, B004B | IA pour le marketing, pour la santé, pour l'agriculture | Nathan (chaire IA) |
 | **Ingénierie logicielle agentique** | Développeur, ingénieur logiciel, architecte | B007A | Développement Web et mobile, méthodes formelles et preuves (TLA+, Lean) | Vacante, portée par la Direction |
 | **Réseaux et infrastructures** | Administrateur réseau, ingénieur réseau | T008A1 à T008A3 | CCNP (T008B) | Vacante, candidat suivi : Geutan |
@@ -68,7 +68,7 @@ La lettre du code reste la clé du prix. On garde les catégories existantes et 
 | E | Éducation | 120 $ | Existante |
 | ES | Service éducatif (accompagnement) | 120 $ (ES001A) | Existante |
 | C | Création (arts, design, médias) | À fixer par Nathan | Proposée, avec la chaire des Arts visuels |
-| S | Sciences et mathématiques | À fixer par Nathan | Proposée, avec l'École des Sciences |
+| N | Sciences naturelles et mathématiques | À fixer par Nathan | Proposée, avec l'École des Sciences |
 | I | Ingénierie et construction | À fixer par Nathan | Proposée, avec l'École de l'Ingénierie |
 | G | Agriculture et environnement (green) | À fixer par Nathan | Proposée, avec l'École de l'Agriculture |
 | H | Santé et bien-être (health) | À fixer par Nathan | Proposée, avec l'École de la Santé |
@@ -77,7 +77,7 @@ La lettre du code reste la clé du prix. On garde les catégories existantes et 
 
 Règle de prix proposée pour une nouvelle catégorie : 120 $ quand le public est surtout fait de particuliers et d'étudiants, 150 $ quand il est surtout fait de professionnels et d'entreprises ; Nathan fixe le prix à l'ouverture.
 
-**Forme des codes** : lettre de catégorie, trois chiffres pour la série, puis une lettre (et un chiffre si la série a des niveaux), comme T001A, E006A1, T008A2. Les codes sans lettre finale prennent un A : T002 devient T002A, T003 devient T003A, E002 devient E002A, BWS001 devient BWS001A. Le site, les tests de niveau et la plateforme gardent l'ancien code comme alias, pour que les anciens liens marchent.
+**Forme des codes** : voir « La nomenclature des codes », plus bas. Les tableaux de ce document gardent les codes actuels tant que Nathan n'a pas validé la nouvelle nomenclature.
 
 ## L'organisation d'ensemble
 
@@ -245,14 +245,66 @@ Seule la chaire IA est tenue (par Nathan). Une chaire vacante est **portée par 
 - **Taux** : aucun taux n'est fixé ici. La finance les calcule dans le modèle de rémunération, avec leur preuve, pour qu'aucune part ne fasse perdre d'argent à AIEB ou au formateur ; Merveille et Nathan valident.
 
 ### 6. E002
-Oui, **E002A**, comme E001A. La règle vaut pour tout le catalogue (voir « Forme des codes ») : T002A, T003A, BWS001A, avec l'ancien code gardé comme alias.
+E002 devient **E01-002A** dans la nouvelle nomenclature (voir la section suivante), qui règle d'un coup tous les codes sans lettre de niveau.
 
+## La nomenclature des codes
+Nathan, 28 décembre 2026 : « on peut retravailler cela aussi si c'est nécessaire […] veilles juste à proposer un modèle de nomenclature cohérente et qui tiendra sur la durée ».
+
+### Les règles de durée
+1. **Un code ne porte que ce qui ne change presque jamais** : le public (la catégorie), le domaine (l'école, sur la carte de l'UNESCO, stable depuis 2013), le sujet (la série) et le niveau. Le prix, le formateur, la chaire, la version et la langue sont des attributs du module, jamais des morceaux du code.
+2. **Un code n'est jamais réutilisé**, même après le retrait du module.
+3. **Le numéro de série est unique dans sa catégorie et ne change jamais**, même si le module change d'école : seul le segment d'école bouge, et l'ancien code reste un alias.
+4. **Chaque module a aussi un identifiant interne immuable** dans la plateforme, que personne ne voit ; le code public peut ainsi évoluer sans casser les inscriptions, les certificats ni les paiements.
+5. **Un changement de contenu ne change pas le code** : il donne une nouvelle version (par exemple v2027.1). Seul un changement des acquis visés crée un nouveau niveau ou une nouvelle série.
+
+### La forme
+`<Catégorie><École>-<Type><Série><Niveau><Partie>`
+
+| Segment | Valeurs | Exemple |
+|---|---|---|
+| Catégorie | Une lettre : T, B, E aujourd'hui ; C, N, I, G, H, V, K à l'ouverture des écoles candidates. Elle donne le public et, par la table des catégories, le prix | **T** |
+| École | Deux chiffres : le grand domaine de la classification de l'UNESCO (00 à 10) ; les écoles propres à AIEB prennent 20 et au-delà (20 = Mariage) | **06** (Numérique) |
+| Type | Rien pour un module ; **S** pour un service d'accompagnement ; **W** pour un atelier ponctuel ou une série d'ateliers | **S** |
+| Série | Trois chiffres, unique dans la catégorie, attribuée par la chaire au registre du catalogue | **008** |
+| Niveau | **A** fondamental, **B** intermédiaire, **C** avancé, comme les niveaux A, B et C du CECR | **A** |
+| Partie | Un chiffre, seulement quand un niveau se découpe en modules successifs (CCNA en trois parties, sous-niveaux A1 et A2 du CECR) | **1** |
+
+Exemples : **T06-008A1** est la première partie du CCNA ; **E02-006B2** est l'anglais B2 ; **E01-S001A** est l'accompagnement de mémoire ES001A.
+
+**Les cohortes** prennent le code du module, l'année et le mois du démarrage, puis une lettre d'ordre : **B04-008A-2702A** est la première cohorte de B04-008A qui démarre en février 2027. L'année vient avant le mois pour que les cohortes se rangent d'elles-mêmes dans l'ordre ; la cohorte ES001A 1226A garde son nom.
+
+**Fichiers et adresses** : le code s'écrit en minuscules dans les noms de dossiers et les adresses de la plateforme (`modules/t06-008a1`, `/modules/t06-008a1`).
+
+### Le passage des anciens codes aux nouveaux
+Les numéros de série actuels sont gardés pour que l'équipe et les anciens apprenants s'y retrouvent. T002 et T001A traitent du même sujet à deux niveaux : T002 devient donc le niveau B de la série 001.
+
+| Ancien code | Module | Nouveau code |
+|---|---|---|
+| T001A | Machine Learning Fundamentals | T06-001A |
+| T002 | Advanced Machine Learning | T06-001B |
+| T003 | Data Science Fundamentals | T06-003A |
+| T004A, T004B | Machine Learning et Deep Learning with TensorFlow | T06-004A, T06-004B |
+| T005A, T005B | Machine Learning et Deep Learning with PyTorch | T06-005A, T06-005B |
+| T008A1 à T008A3 | CCNA | T06-008A1 à T06-008A3 |
+| B001A (B001A1 à A3) | AI Adoption for Enterprises | B06-001A (B06-001A1 à A3) |
+| B003A, B003B | AI for Human Resources | B06-003A, B06-003B |
+| B004A, B004B | AI for Finances | B06-004A, B06-004B |
+| B007A | Agentic Software Engineering | B06-007A |
+| B008A, B008B, B008C1, B008C2 | Série Agile (en préparation) | B04-008A, B04-008B, B04-008C1, B04-008C2 |
+| E001A | AI for Educators | E01-001A |
+| E002 | AI for Learners | E01-002A |
+| E006A1 à E006C2 | Anglais, du A1 au C2 | E02-006A1 à E02-006C2 |
+| E008A… | École du Mariage (à concevoir) | E20-008A… |
+| ES001A | Accompagnement de mémoire | E01-S001A |
+| BWS001 | Everyone Can Cook AI | B06-W001A (école à confirmer) |
+
+**Mise en place** : la plateforme porte les nouveaux codes dès son lancement ; le site, la boutique Fondeka et les formulaires Tally gardent les anciens codes comme alias jusqu'à la fin de leur usage. Aucun certificat déjà délivré ne change.
 ## Veille
 - **École de l'Éducation** : suivre les travaux du Levitt Lab sur l'avenir de l'éducation. La vidéo citée par Nathan semble être la conversation entre l'économiste Steve Levitt et Ben Gomes, technologue en chef de Google pour l'éducation ; à confirmer en la regardant.
 
 ## Ce que la plateforme doit prévoir
 - Les entités **École** (rattachée à un domaine CITE-F, nom traduit), **Chaire**, **Parcours métier** et **Module** ; un module porte son école, sa chaire et sa catégorie, et son prix suit la catégorie.
-- Une table des **catégories** qui s'étend sans changer le code, et des **alias de codes** pour les anciens codes.
+- Une table des **catégories** qui s'étend sans changer le code, l'**identifiant interne immuable** de chaque module, son **code public** selon la nomenclature, ses **versions**, et des **alias de codes** pour les anciens codes.
 - Les rôles de **responsable d'école**, de **responsable de chaire** et le **conseil académique** dans la matrice de validation (tableau « Qui valide quoi »), avec le cloisonnement aieb-classroom et aieb-office pour une même personne qui est apprenant et responsable.
 - La **boucle de recrutement** : profils vivants par chaire, tests par rôle, vivier d'alumni et de mentors, preuve financière avant nomination.
 - Le **plan de validation** : un statut par candidat (étapes 0 à 6), les preuves déposées et leur validateur, et les mesures de cohorte qui nourrissent l'étape 3.
