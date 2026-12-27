@@ -319,7 +319,7 @@ Décision de Nathan (28 décembre 2026) : chaque page de module, sur le site com
 - Les rôles de **responsable d'école**, de **responsable de chaire** et le **conseil académique** dans la matrice de validation (tableau « Qui valide quoi »), avec le cloisonnement aieb-classroom et aieb-office pour une même personne qui est apprenant et responsable.
 - La **boucle de recrutement** : profils vivants par chaire, tests par rôle, vivier d'alumni et de mentors, preuve financière avant nomination.
 - Le **plan de validation** : un statut par candidat (étapes 0 à 6), les preuves déposées et leur validateur, et les mesures de cohorte qui nourrissent l'étape 3.
-- Le **format commun** des modules et le **formulaire Projet** après l'inscription.
+- Le **format commun** des modules (5 ateliers de 4 h, 20 h encadrées, 40 h de projet, **2 crédits** par module, décision de Nathan du 28 décembre 2026) et le **formulaire Projet** après l'inscription (`backlog/project-form.md`).
 
 ## Sources
 | Source | Lien | Statut |
