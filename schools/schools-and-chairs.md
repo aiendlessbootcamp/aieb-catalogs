@@ -191,12 +191,12 @@ Pour Augustin, Geutan et Maurice, candidats suivis, on rassemble leurs titres da
 | 0 | **Candidat suivi** | Repéré par Nathan ; profil et titres déclarés dans le dossier du personnel | Nathan |
 | 1 | **Preuve de métier** | Titres vérifiés (lien public ou diplôme au Drive privé) et une réalisation concrète de la spécialité, présentée en revue | Nathan |
 | 2 | **Formateur à l'essai** | Test de recrutement par rôle réussi, puis une cohorte co-animée avec un formateur confirmé, au format commun (5 ateliers, projets DSR) | Formateur confirmé, puis Nathan |
-| 3 | **Formateur confirmé** | Cohortes menées seul, avec les mesures de la plateforme : projets d'apprenants validés en revue, assiduité, retours des apprenants, respect du format | Conseil académique |
+| 3 | **Formateur confirmé** | Trois cohortes menées seul, avec les mesures de la plateforme : projets d'apprenants validés en revue, assiduité, retours des apprenants, respect du format | Conseil académique |
 | 4 | **Preuve de conception** | Une fiche de module écrite ou refondue, fondée sur des sources publiques citées, validée par le conseil | Conseil académique |
 | 5 | **Preuve financière** | Le modèle de la finance montre que la chaire tient avec ce responsable | Finance (Merveille) |
 | 6 | **Responsable de chaire** | Nomination par Nathan, annexe Chaire au contrat, revue de la chaire chaque année | Nathan |
 
-**À fixer par Nathan** : le nombre de cohortes menées seul à l'étape 3 (je propose deux) et les seuils des mesures (part de projets validés, assiduité), une fois qu'on aura les chiffres des premières cohortes.
+**Décidé par Nathan (28 décembre 2026)** : à l'étape 3, le formateur mène **trois cohortes seul** avant de viser une chaire. **Reste à fixer** : les seuils des mesures (part de projets validés, assiduité), une fois qu'on aura les chiffres des premières cohortes.
 
 Pour un **alumni**, les étapes 0 à 2 s'appuient sur sa progression dans le bootcamp (certificats, mentor pair, mentor de série). Pour un **praticien externe** comme Geutan ou Maurice, elles se font par le test, la réalisation et la cohorte d'essai.
 
