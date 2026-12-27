@@ -1,6 +1,6 @@
 # AIEB-CAT-001 — Refondre le catalogue en Agile Design Science Research
 
-- **Statut** : ouvert, plan v0.1 du 27 décembre 2026, à valider par Nathan (ACT-20261227-1855)
+- **Statut** : en cours, plan v0.2 du 27 décembre 2026 : décisions de Nathan intégrées (ACT-20261227-1855)
 - **Domaine** : pédagogie
 - **Équipe** : management (Nathan Bangwa)
 - **Bloque** : les nouvelles fiches (série Agile, B001A découpé, École du Mariage) et la mise à jour des fiches existantes
@@ -13,11 +13,22 @@ Comment faire de chaque module un accompagnement orienté projet, en Agile Desig
 ## Ce qu'on sait
 - **Le modèle existe déjà** : l'accompagnement ES001A. Chaque apprenant a une fiche sujet (rubrique 07 « Artefact et évaluation »), tient un journal de conception, et chaque atelier est un sprint qui finit par une revue en séance (`es001a-ai-thesis-and-applied-research/docs/method/dsr-trial-1226a.md`, DEC-010).
 - **Les fiches actuelles** (PDF V0926) suivent toutes le même plan : 4 ateliers (5 pour B007A), un projet de fin de module générique ou des « cas pratiques adaptés ». Volume affiché : **20 h** pour E006 et B007A, **15 h** pour B001A, B003, B004 et T001 à T005.
-- **« E001A » dans le message de Nathan** désigne, d'après son contenu, le module **B001A AI Adoption for Enterprises** (son atelier 02 est « VSM et optimisation de la chaîne de valeur »). Dans le catalogue, E001 est « IA pour les éducateurs ». À confirmer par Nathan.
+- **B001A et E001A sont deux modules différents** (Nathan, 27 décembre 2026) : B001A AI Adoption for Enterprises, E001A AI for Educators. La refonte sur la chaîne de valeur porte sur l'adoption de l'IA par les entreprises, donc sur **B001A** (son atelier 02 est déjà « VSM et optimisation de la chaîne de valeur »).
 - **La relecture critique du code d'agent** est déjà à moitié dans B007A : atelier 04 « Sécurité et évaluation des agents ».
 - **Règle des cohortes** : toutes les cohortes démarrent le premier lundi du mois (Nathan, 26 décembre 2026).
 
-## Le principe commun à tous les modules (proposé)
+## Décisions de Nathan (27 décembre 2026, 19 h 27)
+1. **Série Agile = B008** : B008A, B008B, B008C1, B008C2.
+2. **Prix fixés par catégorie** : Éducation 120 $, Technique 120 $, Business 150 $. La série Agile est en B, donc **150 $** par module.
+3. **Format de tous les modules** : **5 ateliers**, ateliers de 5 h ; le 5e atelier couvre naturellement l'activité « communiquer » du DSRM.
+4. **Rythme** : **deux sprints de deux semaines** = ateliers 01 à 04 ; puis l'**atelier 05 de communication** (démonstrations et présentations), avec une semaine de plus, comme le mois prévu en plus pour les soutenances ES001A.
+5. **Apprenant sans projet** : c'est une occasion de lui en donner un ; en général chacun a une idée de projet qu'il suffit de faire parler. Le projet se recueille dans un **formulaire Projet, après l'inscription**, avant le début de la cohorte ou au tout début, **jamais dans le formulaire du test de niveau** (les personnes pourraient croire qu'on va leur prendre leur projet).
+6. **B001A ≠ E001A** (voir plus haut).
+7. **École du Mariage** : catégorie Éducation, donc série **E008** (E008A…). L'organisation des écoles et de leurs chaires fait l'objet d'une proposition à part : [`schools/schools-and-chairs.md`](../schools/schools-and-chairs.md).
+
+**Point à confirmer** : l'atelier 05 de communication est-il compté dans les 20 h (4 ateliers de 5 h = 20 h, plus la semaine de démonstrations), ou les 20 h couvrent-elles les 5 ateliers (4 h chacun) ? Le plan suit la première lecture : 4 × 5 h de sprints, plus l'atelier 05.
+
+## Le principe commun à tous les modules
 1. **Un parcours = une feuille de route** pour maîtriser un domaine : une série de modules ordonnés, chacun avec une valeur précise et mesurable, comme la série d'anglais E006 (un niveau CECR par module).
 2. **Un projet pratique par apprenant**, à la place du projet fil rouge ou du cas d'étude de type terrain de jeu. À l'inscription, l'apprenant remplit une **fiche projet** courte, tirée de la fiche sujet ES001A v2 : problème, artefact visé, critères d'évaluation écrits avant de construire.
 3. **Chaque atelier est un sprint Agile DSR** : le concept de l'atelier, puis son application au projet de chacun, puis une revue en séance et dix minutes sur ce qu'on a appris. L'apprenant tient un **journal de conception**, une page par atelier.
@@ -29,9 +40,9 @@ Comment faire de chaque module un accompagnement orienté projet, en Agile Desig
 | 02 | 3. Concevoir et développer (première itération) | Conception provisoire de l'artefact |
 | 03 | 3. Développer (itération suivante), 4. Démontrer | L'artefact qui tourne sur son cas réel |
 | 04 | 5. Évaluer | Mesure face aux critères de l'atelier 01, retours des pairs |
-| 05 (si le module en a 5) | 6. Communiquer | Démonstration devant la cohorte ou un jury |
+| 05 (semaine des démonstrations) | 6. Communiquer | Démonstration devant la cohorte ou un jury |
 
-Dans un module à 4 ateliers, l'activité 6 se fait en fin d'atelier 04. Quand l'évaluation déçoit, l'apprenant revient aux activités 1 ou 2 : c'est une itération prévue, notée dans le journal.
+Les ateliers 01-02 forment le sprint 1 et les ateliers 03-04 le sprint 2, chacun de deux semaines, avec une revue de sprint à la fin. Quand l'évaluation déçoit, l'apprenant revient aux activités 1 ou 2 : c'est une itération prévue, notée dans le journal.
 
 5. **Le certificat** porte sur l'artefact évalué, avec la grille du module : c'est ce qui donne du poids au certificat (IDEA-20261227-1433-2).
 6. **Les supports gardent des exemples**, génériques et fictifs, pour expliquer le concept ; le projet de l'apprenant sert à l'appliquer. Aucun projet réel d'apprenant dans Git (I2) : fiches et journaux restent dans le Drive `learners-confidential`.
@@ -60,27 +71,27 @@ flowchart LR
 | **Série Agile (nouvelle)** | à créer | Voir plus bas ; animée par Nathan | 1 |
 | **Entreprise** | B001A | Retravaillé sur la modélisation de la chaîne de valeur et découpé en modules successifs (plus bas) | 2 |
 | **Entreprise** | B007A | Atelier 04 : ajouter la relecture critique du code d'agent, comme compétence pratiquée sur les PR de son propre projet (grille de relecture, niveau de risque, tests visibles) | 3 |
-| **Entreprise** | B003A/B, B004A/B | Le projet devient un processus RH ou financier de l'organisation de l'apprenant ; 15 h passent à 20 h si Nathan le décide | 4 |
+| **Entreprise** | B003A/B, B004A/B | Le projet devient un processus RH ou financier de l'organisation de l'apprenant ; passage à 5 ateliers | 4 |
 | **Technique** | T001A à T005B, T008A1 à A3 | Le projet de fin de module générique (par exemple « réseau d'une petite entreprise sur simulateur » en T008A1) devient le projet de l'apprenant, présent dès l'atelier 01 | 5 |
 | **Éducation** | E006A1 à C2 | Peu de changement : la valeur est déjà précise ; le projet devient un objectif de communication réel (entretien, exposé, mémoire) | 6 |
 | **Éducation** | E001, E002 | Pas encore de fiche : les concevoir directement en Agile DSR | 7 |
 | **Service** | ES001A | Déjà le modèle ; rien ne change | — |
 | **École du Mariage (nouvelle)** | à créer | Voir plus bas | 8 |
 
-## Série Agile (esquisse, codes et prix à décider)
-Nathan anime ces ateliers. Chaque module : 4 ateliers, 20 h, un mois ; le projet de l'apprenant est mené en sprints pendant le module lui-même.
+## Série Agile B008 (150 $ par module)
+Nathan anime ces ateliers. Chaque module : 5 ateliers, deux sprints de deux semaines puis l'atelier de communication ; le projet de l'apprenant est mené en sprints pendant le module lui-même.
 
-| Module (nom provisoire) | Valeur précise à la fin du module |
-|---|---|
-| Agile Project Management Fundamentals | Son projet conduit en Scrum ou en Kanban : backlog, deux sprints menés, revue et rétrospective faites |
-| Agile Software Development | Son logiciel livré en petits incréments, avec tests écrits d'abord et intégration continue |
-| Agile for HR | Un processus RH de son organisation (recrutement, intégration) conduit en sprints, avec ses mesures |
-| Agile for Mechanical Engineering | Un projet de conception mécanique découpé en itérations courtes, avec prototypes évalués |
+| Code | Module (nom provisoire) | Valeur précise à la fin du module |
+|---|---|---|
+| B008A | Agile Project Management Fundamentals | Son projet conduit en Scrum ou en Kanban : backlog, deux sprints menés, revue et rétrospective faites |
+| B008B | Agile Software Development | Son logiciel livré en petits incréments, avec tests écrits d'abord et intégration continue |
+| B008C1 | Agile for HR | Un processus RH de son organisation (recrutement, intégration) conduit en sprints, avec ses mesures |
+| B008C2 | Agile for Mechanical Engineering | Un projet de conception mécanique découpé en itérations courtes, avec prototypes évalués |
 
 D'autres secteurs pourront suivre (finance, éducation, santé). La connaissance pratique de l'Agile devient aussi une compétence obligatoire au recrutement : ce point relève d'`aieb-human-resources`.
 
 ## B001A retravaillé sur la chaîne de valeur (esquisse)
-Trois modules successifs, chacun avec une valeur précise sur l'organisation de l'apprenant :
+Trois modules successifs (B001A1 à B001A3, 150 $ chacun, sur le modèle E006A1… et T008A1…), chacun avec une valeur précise sur l'organisation de l'apprenant. Le nombre de modules reste à confirmer par Nathan.
 
 | Module (nom provisoire) | Valeur précise à la fin du module |
 |---|---|
@@ -90,8 +101,8 @@ Trois modules successifs, chacun avec une valeur précise sur l'organisation de 
 
 Les chaînes de valeur par niveau (entreprise, puis par équipe ou par rôle, avec entrées et sorties) relient ce parcours au module « Value Chain » de la plateforme et à Lora Business Platform : cette partie appartient au fil de la plateforme.
 
-## École du Mariage (esquisse)
-- Une école d'AIEB, avec des modules sur le mariage, pour enseigner et préparer sincèrement les couples. Elle reprend l'offre Wedaya « mariage centré sur Jésus » et son programme par public (célibataires, en couple, fiancés, mariés, divorcés).
+## École du Mariage, série E008 (esquisse)
+- Catégorie Éducation (120 $ par module). Une école d'AIEB, avec des modules sur le mariage, pour enseigner et préparer sincèrement les couples. Elle reprend l'offre Wedaya « mariage centré sur Jésus » et son programme par public (célibataires, en couple, fiancés, mariés, divorcés).
 - Partenariat envisagé avec le ministère Andrew Wommack, à Lubumbashi et à l'international : contacts, forme et présence locale à vérifier ; partenariat confidentiel tant que rien n'est signé (I9).
 - Le projet de l'apprenant est son propre projet de couple ou de mariage : ses fiches restent dans le Drive confidentiel, jamais dans Git.
 - Tout verset cité est vérifié (Louis Segond 1910) avant usage.
@@ -100,20 +111,11 @@ Les chaînes de valeur par niveau (entreprise, puis par équipe ou par rôle, av
 ## Autres candidats notés
 - Un module sur la sauvegarde du contexte des agents et la reprise à froid, une fois le processus éprouvé sur la plateforme (message de Nathan du 27 décembre 2026).
 
-## Options et recommandation
-Avancer **une modification à la fois, une PR par étape**, dans l'ordre du tableau : la série Agile d'abord, car Nathan peut l'animer tout de suite. Chaque fiche est d'abord écrite en Markdown dans ce dépôt (comme T008), puis les PDF sont refaits avec `tools/fiche_module.py` (PR 1), au décor de la saison, et les diapos livrées aussi en Google Slides.
-
-### Ce que Nathan décide
-1. **Codes de la série Agile** : par exemple une série B008 dans le pilier Entreprise (B008A, B008B, B008C1, B008C2), ou un nouveau pilier.
-2. **Prix** de chaque nouveau module (aucun prix inventé, I5).
-3. **Volume** : passer tous les modules à 15 h vers 20 h, ou garder 15 h là où c'est le cas.
-4. **Rythme** : un atelier par semaine et une revue à chaque atelier, ou deux sprints de deux semaines par module (revues aux ateliers 02 et 04).
-5. **Apprenant sans projet** : lui proposer un problème réel d'une entreprise partenaire ou d'AIEB, ou exiger un projet à l'inscription.
-6. **B001A** : trois modules, deux, ou un seul refondu ; « E001A » est-il bien B001A ?
-7. **École du Mariage** : portée par AIEB, par Wedaya, ou les deux ; nom affiché ; qui contacte le ministère Andrew Wommack.
+## Ordre de travail
+Une modification à la fois, une PR par étape, dans l'ordre du tableau : la série B008 d'abord, car Nathan peut l'animer tout de suite. Chaque fiche est d'abord écrite en Markdown dans ce dépôt (comme T008), puis les PDF sont refaits avec `tools/fiche_module.py` (PR 1), au décor de la saison, et les diapos livrées aussi en Google Slides. Le formulaire Projet est conçu avec la première fiche.
 
 ## Prochaine action
-Relecture de ce plan par Nathan (ACT-20261227-1855), puis les fiches de la série Agile dès qu'il a choisi les codes et les prix.
+Fiches B008A et B008B en Markdown, et le modèle du formulaire Projet ; en parallèle, la proposition d'organisation des écoles et des chaires.
 
 ## Sources
 | Source | Lien | Statut |
