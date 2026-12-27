@@ -264,7 +264,7 @@ Nathan, 28 décembre 2026 : « on peut retravailler cela aussi si c'est nécessa
 |---|---|---|
 | Catégorie | Une lettre : T, B, E aujourd'hui ; C, N, I, G, H, V, K à l'ouverture des écoles candidates. Elle donne le public et, par la table des catégories, le prix | **T** |
 | École | Deux chiffres : le grand domaine de la classification de l'UNESCO (00 à 10) ; les écoles propres à AIEB prennent 20 et au-delà (20 = Mariage) | **06** (Numérique) |
-| Type | Rien pour un module ; **S** pour un service d'accompagnement ; **W** pour un atelier ponctuel ou une série d'ateliers | **S** |
+| Type | Rien pour un module ; **S** pour un service d'accompagnement ; **P** (Paper) pour un atelier ponctuel ou une série d'ateliers, en général bâti autour d'un article ou d'un ouvrage (choix de Nathan, 28 décembre 2026) | **S** |
 | Série | Trois chiffres, unique dans la catégorie, attribuée par la chaire au registre du catalogue | **008** |
 | Niveau | **A** fondamental, **B** intermédiaire, **C** avancé, comme les niveaux A, B et C du CECR | **A** |
 | Partie | Un chiffre, seulement quand un niveau se découpe en modules successifs (CCNA en trois parties, sous-niveaux A1 et A2 du CECR) | **1** |
@@ -296,7 +296,7 @@ Les numéros de série actuels sont gardés pour que l'équipe et les anciens ap
 | E006A1 à E006C2 | Anglais, du A1 au C2 | E02-006A1 à E02-006C2 |
 | E008A… | École du Mariage (à concevoir) | E20-008A… |
 | ES001A | Accompagnement de mémoire | E01-S001A |
-| BWS001 | Everyone Can Cook AI | B06-W001A (école à confirmer) |
+| BWS001 | Everyone Can Cook AI | B06-P001A (école à confirmer) |
 
 **Mise en place** : la plateforme porte les nouveaux codes dès son lancement ; le site, la boutique Fondeka et les formulaires Tally gardent les anciens codes comme alias jusqu'à la fin de leur usage. Aucun certificat déjà délivré ne change.
 ## Veille
