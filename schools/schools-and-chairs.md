@@ -1,13 +1,13 @@
 # Les écoles d'AIEB, leurs chaires et leurs modules
 
-> Proposition v0.4 du 28 décembre 2026, à finaliser avec Nathan, puis à passer au fil de la plateforme pour la fin de sa conception. Demandes de Nathan du 27 décembre 2026 : organiser les écoles avec leurs chaires et leurs modules ; proposer l'organisation d'ensemble et les profils pour tenir une chaire ; couvrir l'ensemble des connaissances avec une approche pratique et un apprentissage par métier ; puis des propositions cohérentes sur les six points à discuter, les catégories élargies, plusieurs chaires par école, la boucle de recrutement et les spécialités de l'École du Numérique.
+> Proposition v0.5 du 28 décembre 2026, à finaliser avec Nathan, puis à passer au fil de la plateforme pour la fin de sa conception. Demandes de Nathan du 27 décembre 2026 : organiser les écoles avec leurs chaires et leurs modules ; proposer l'organisation d'ensemble et les profils pour tenir une chaire ; couvrir l'ensemble des connaissances avec une approche pratique et un apprentissage par métier ; puis des propositions cohérentes sur les six points à discuter, les catégories élargies, plusieurs chaires par école, la boucle de recrutement et les spécialités de l'École du Numérique.
 > Idée d'origine : IDEA-20261216-0054-14. Chantier lié : [AIEB-CAT-001](../backlog/catalog-redesign-agile-dsr.md). Aucun prix ni aucune date ne change tant que Nathan n'a pas validé.
 
 ## Ce qui est décidé par Nathan (27 décembre 2026)
 - Une école peut avoir **plusieurs chaires** : une chaire par spécialité, c'est-à-dire par série de modules ou par groupe de séries proches.
 - Les **catégories** peuvent être étendues au-delà de T, B, E et ES si c'est utile.
-- **Augustin Bakari** tient la chaire des **Langues (anglais)**. **Geutan** tient la chaire des **Réseaux**, et se spécialise aussi en cybersécurité.
-- **Maurice** tient la chaire **Cloud et DevOps** (décision du 28 décembre 2026). Geutan et Maurice viennent tous deux de la faculté des sciences informatiques de l'UDBL.
+- **Une chaire ne se donne pas, elle s'assume après une preuve** (28 décembre 2026). Nathan tient la chaire IA ; les autres chaires restent vacantes tant qu'aucun candidat n'a fait sa preuve (voir « Le plan de validation des compétences »).
+- **Candidats suivis par Nathan** : Augustin Bakari pour les **Langues (anglais)** ; Geutan pour les **Réseaux** et la **cybersécurité** ; Maurice pour **Cloud et DevOps**. Geutan et Maurice viennent tous deux de la faculté des sciences informatiques de l'UDBL.
 - L'École de l'Éducation fait une **veille sur le Levitt Lab**, à partir de sa conversation avec le responsable de l'éducation de Google que Nathan a aimée ([vidéo](https://youtu.be/U-7THjkQdbg)).
 - Les chaires et les mentors sont des **praticiens avérés** (GDE, master, instructeur Cisco agréé, doctorat…), avec des contenus fondés sur la recherche, en vue de l'agrément du ministère de l'Enseignement supérieur (fil de la plateforme, même jour).
 
@@ -46,11 +46,11 @@ Domaine CITE-F 06 (technologies de l'information et de la communication). Chaque
 | Spécialité (chaire) | Exemples de métiers | Modules aujourd'hui | Séries à créer | Responsable |
 |---|---|---|---|---|
 | **IA et science des données** | Ingénieur en apprentissage automatique, data scientist, chercheur en IA | T001A, T002A, T003A, T004A, T004B, T005A, T005B | Vision par ordinateur, traitement du langage, IA générative | Nathan |
-| **IA appliquée aux métiers** | Responsable de la transformation par l'IA, analyste métier | B001A (B001A1 à A3), B003A, B003B, B004A, B004B | IA pour le marketing, pour la santé, pour l'agriculture | Nathan (intérim) |
-| **Ingénierie logicielle agentique** | Développeur, ingénieur logiciel, architecte | B007A | Développement Web et mobile, méthodes formelles et preuves (TLA+, Lean) | Nathan (intérim) |
-| **Réseaux et infrastructures** | Administrateur réseau, ingénieur réseau | T008A1 à T008A3 | CCNP (T008B) | Geutan |
-| **Cybersécurité** | Analyste SOC, pentesteur, auditeur sécurité | Aucun | Fondamentaux de la cybersécurité, sécurité par conception, preuves de sécurité | Geutan (avec les Réseaux au départ) |
-| **Cloud et DevOps** | Ingénieur cloud, ingénieur DevOps, SRE | Aucun | Cloud (Google Cloud, AWS), conteneurs et CI/CD | Maurice |
+| **IA appliquée aux métiers** | Responsable de la transformation par l'IA, analyste métier | B001A (B001A1 à A3), B003A, B003B, B004A, B004B | IA pour le marketing, pour la santé, pour l'agriculture | Nathan (chaire IA) |
+| **Ingénierie logicielle agentique** | Développeur, ingénieur logiciel, architecte | B007A | Développement Web et mobile, méthodes formelles et preuves (TLA+, Lean) | Vacante, portée par la Direction |
+| **Réseaux et infrastructures** | Administrateur réseau, ingénieur réseau | T008A1 à T008A3 | CCNP (T008B) | Vacante, candidat suivi : Geutan |
+| **Cybersécurité** | Analyste SOC, pentesteur, auditeur sécurité | Aucun | Fondamentaux de la cybersécurité, sécurité par conception, preuves de sécurité | Vacante, candidat suivi : Geutan |
+| **Cloud et DevOps** | Ingénieur cloud, ingénieur DevOps, SRE | Aucun | Cloud (Google Cloud, AWS), conteneurs et CI/CD | Vacante, candidat suivi : Maurice |
 | **Ingénierie des données** | Ingénieur des données, administrateur de bases de données, analyste BI | Aucun | Bases de données, pipelines de données, tableaux de bord | À pourvoir |
 | **Produit numérique et expérience utilisateur** | Product manager, designer UX/UI | Aucun | Conception d'interfaces, Agentic UX | À pourvoir |
 | **Systèmes embarqués, objets connectés et robotique** | Technicien IoT, roboticien | Aucun | Objets connectés, robotique (en lien avec l'Ingénierie) | À pourvoir |
@@ -181,7 +181,24 @@ Mêmes repères que le document d'architecture de la plateforme, complétés pou
 | Mariage | Expérience reconnue de l'accompagnement des couples (pastorale, conseil conjugal), adhésion à la vision de l'école, définie avec Wedaya, discrétion absolue |
 | Écoles candidates | Le socle commun, plus un professionnel en exercice du métier visé, avec des réalisations vérifiables |
 
-Pour Augustin, Geutan et Maurice, nommés par Nathan, on rassemble leurs titres dans leur dossier du personnel ; ce qui manque au repère devient un objectif de développement daté, pas un frein à leur nomination. Geutan est aussi inscrit à l'accompagnement ES001A : ses deux rôles restent séparés dans la plateforme (aieb-classroom pour l'apprenant, aieb-office pour la chaire).
+Pour Augustin, Geutan et Maurice, candidats suivis, on rassemble leurs titres dans leur dossier du personnel (Drive privé) ; ce qui manque au repère devient un objectif daté de leur plan de validation. Geutan est aussi inscrit à l'accompagnement ES001A : ses deux rôles restent séparés dans la plateforme (aieb-classroom pour l'apprenant, aieb-office pour le candidat).
+
+## Le plan de validation des compétences
+**La progression du bootcamp ne suffit pas à elle seule.** Elle prouve qu'une personne a appris et sait accompagner des pairs, ce qui mène jusqu'à formateur. Une chaire demande en plus de concevoir des modules, de faire réussir plusieurs cohortes et de porter une spécialité sans perdre d'argent. Le plan reprend donc la progression comme première preuve, puis ajoute les preuves propres à la chaire. Un praticien venu de l'extérieur entre directement à l'étape 1.
+
+| Étape | Statut | Preuve attendue | Qui valide |
+|---|---|---|---|
+| 0 | **Candidat suivi** | Repéré par Nathan ; profil et titres déclarés dans le dossier du personnel | Nathan |
+| 1 | **Preuve de métier** | Titres vérifiés (lien public ou diplôme au Drive privé) et une réalisation concrète de la spécialité, présentée en revue | Nathan |
+| 2 | **Formateur à l'essai** | Test de recrutement par rôle réussi, puis une cohorte co-animée avec un formateur confirmé, au format commun (5 ateliers, projets DSR) | Formateur confirmé, puis Nathan |
+| 3 | **Formateur confirmé** | Cohortes menées seul, avec les mesures de la plateforme : projets d'apprenants validés en revue, assiduité, retours des apprenants, respect du format | Conseil académique |
+| 4 | **Preuve de conception** | Une fiche de module écrite ou refondue, fondée sur des sources publiques citées, validée par le conseil | Conseil académique |
+| 5 | **Preuve financière** | Le modèle de la finance montre que la chaire tient avec ce responsable | Finance (Merveille) |
+| 6 | **Responsable de chaire** | Nomination par Nathan, annexe Chaire au contrat, revue de la chaire chaque année | Nathan |
+
+**À fixer par Nathan** : le nombre de cohortes menées seul à l'étape 3 (je propose deux) et les seuils des mesures (part de projets validés, assiduité), une fois qu'on aura les chiffres des premières cohortes.
+
+Pour un **alumni**, les étapes 0 à 2 s'appuient sur sa progression dans le bootcamp (certificats, mentor pair, mentor de série). Pour un **praticien externe** comme Geutan ou Maurice, elles se font par le test, la réalisation et la cohorte d'essai.
 
 ## Les réponses aux six points à discuter (propositions)
 
@@ -209,13 +226,13 @@ Ils restent à l'**École du Numérique**, chaire **IA appliquée aux métiers**
 ### 3. Qui tient chaque école et chaque chaire
 | École | Responsable d'école | Chaires et responsables |
 |---|---|---|
-| Numérique | Nathan | IA et science des données, IA appliquée, Ingénierie logicielle agentique : Nathan · Réseaux et infrastructures, Cybersécurité : Geutan · Cloud et DevOps : Maurice |
-| Management, Finance et Droit | Nathan (intérim) | Agile et gestion de projet : Nathan · Practical MBA : Nathan (après son MBA) |
-| Arts, Lettres et Langues | Augustin (intérim, à confirmer) | Langues (anglais) : Augustin |
-| Éducation | Nathan (intérim) | Recherche et mémoires (ES001A) : Nathan · IA pour l'éducation : à pourvoir |
+| Numérique | Nathan | IA et science des données, IA appliquée : Nathan · Ingénierie logicielle agentique : vacante · Réseaux et infrastructures, Cybersécurité : vacantes, candidat suivi Geutan · Cloud et DevOps : vacante, candidat suivi Maurice |
+| Management, Finance et Droit | Direction (Nathan) | Agile et gestion de projet : vacante · Practical MBA : vacante (Nathan, après son MBA) |
+| Arts, Lettres et Langues | Direction (Nathan) | Langues (anglais) : vacante, candidat suivi Augustin |
+| Éducation | Direction (Nathan) | Recherche et mémoires (ES001A) : vacante · IA pour l'éducation : vacante |
 | Mariage | À pourvoir (Nathan porte le cadrage avec Wedaya) | Mariage et vie de couple : à pourvoir |
 
-Le cumul est permis au départ ; sa limite est le nombre de cohortes que Nathan peut animer chaque mois, à chiffrer par la finance dans le modèle de rémunération. Chaque chaire tenue par intérim a un profil vivant ouvert, pour la confier dès qu'un praticien est trouvé.
+Seule la chaire IA est tenue (par Nathan). Une chaire vacante est **portée par la Direction** : Nathan garde la validation de ses modules et de ses cohortes, sans être nommé responsable. Chaque chaire vacante a un profil vivant ouvert et, quand il existe, un candidat suivi qui avance dans le plan de validation. Un même responsable peut tenir plusieurs chaires s'il a fait la preuve pour chacune.
 
 ### 4. Rythme du conseil académique
 - **Toutes les deux semaines**, au rythme des sprints, en court : la revue de chaque chaire remonte au conseil.
@@ -238,6 +255,7 @@ Oui, **E002A**, comme E001A. La règle vaut pour tout le catalogue (voir « Form
 - Une table des **catégories** qui s'étend sans changer le code, et des **alias de codes** pour les anciens codes.
 - Les rôles de **responsable d'école**, de **responsable de chaire** et le **conseil académique** dans la matrice de validation (tableau « Qui valide quoi »), avec le cloisonnement aieb-classroom et aieb-office pour une même personne qui est apprenant et responsable.
 - La **boucle de recrutement** : profils vivants par chaire, tests par rôle, vivier d'alumni et de mentors, preuve financière avant nomination.
+- Le **plan de validation** : un statut par candidat (étapes 0 à 6), les preuves déposées et leur validateur, et les mesures de cohorte qui nourrissent l'étape 3.
 - Le **format commun** des modules et le **formulaire Projet** après l'inscription.
 
 ## Sources
