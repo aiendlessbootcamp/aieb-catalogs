@@ -106,7 +106,7 @@ Voir « Les spécialités de l'École du Numérique » : dix chaires.
 | Chaire | Domaine CITE-F | Métiers | Modules aujourd'hui | Séries à créer |
 |---|---|---|---|---|
 | **Génie électrique, énergie et automatisme** | 0713, 0714 | Électricien, technicien en énergie solaire, automaticien | Aucun | Énergie solaire, automates et capteurs |
-| **Génie mécanique et maintenance** | 0715, 0716 | Technicien de maintenance, mécanicien | Aucun | Maintenance prédictive avec l'IA, conception mécanique |
+| **Génie mécanique et maintenance** | 0715, 0716 | Technicien de maintenance, mécanicien | B04-008C2 (Agile pour le génie mécanique, emprunté à l'École du Management) | Maintenance prédictive avec l'IA, conception mécanique |
 | **Mines, procédés et transformation** | 0711, 0721 à 0724 | Technicien des mines, agent de transformation | Aucun | Mines et données (Katanga), agroalimentaire et matériaux |
 | **Architecture, bâtiment et génie civil** | 0731, 0732 | Conducteur de travaux, dessinateur, technicien du bâtiment | Aucun | Métré et devis, modélisation du bâtiment |
 
