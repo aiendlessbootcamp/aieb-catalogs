@@ -25,6 +25,7 @@ Nos parcours d'apprentissage sont structurés en trois piliers fondamentaux :
 - b003-ai-for-human-ressources : Optimisation des processus RH par l'intelligence artificielle
 - b004-ai-for-finances : Intelligence artificielle appliquée à la gestion financière et comptable
 - b007-agentic-software-engineering : Transformation de l'ingénierie logicielle par les agents intelligents
+- b008-agile : Série Agile (B04-008A Gestion de projet Agile, B04-008B Développement logiciel Agile ; B04-008C1 et C2 à écrire), 150 $ par module, 20 h et 2 crédits
 
 #### Piliers Éducation (ai-for-education)
 - e001-ai-for-educators : Intégration de l'intelligence artificielle pour les enseignants et formateurs

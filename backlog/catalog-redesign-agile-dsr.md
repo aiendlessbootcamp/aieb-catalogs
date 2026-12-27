@@ -1,6 +1,6 @@
 # AIEB-CAT-001 — Refondre le catalogue en Agile Design Science Research
 
-- **Statut** : en cours, plan v0.2 du 27 décembre 2026 : décisions de Nathan intégrées (ACT-20261227-1855)
+- **Statut** : en cours, plan v0.3 du 28 décembre 2026 : format des modules et crédits décidés par Nathan ; fiches B04-008A et B04-008B écrites (ACT-20261227-1855)
 - **Domaine** : pédagogie
 - **Équipe** : management (Nathan Bangwa)
 - **Bloque** : les nouvelles fiches (série Agile, B001A découpé, École du Mariage) et la mise à jour des fiches existantes
@@ -20,13 +20,17 @@ Comment faire de chaque module un accompagnement orienté projet, en Agile Desig
 ## Décisions de Nathan (27 décembre 2026, 19 h 27)
 1. **Série Agile = B008** : B008A, B008B, B008C1, B008C2.
 2. **Prix fixés par catégorie** : Éducation 120 $, Technique 120 $, Business 150 $. La série Agile est en B, donc **150 $** par module.
-3. **Format de tous les modules** : **5 ateliers**, ateliers de 5 h ; le 5e atelier couvre naturellement l'activité « communiquer » du DSRM.
+3. **Format de tous les modules** : **5 ateliers** ; le 5e atelier couvre naturellement l'activité « communiquer » du DSRM.
 4. **Rythme** : **deux sprints de deux semaines** = ateliers 01 à 04 ; puis l'**atelier 05 de communication** (démonstrations et présentations), avec une semaine de plus, comme le mois prévu en plus pour les soutenances ES001A.
 5. **Apprenant sans projet** : c'est une occasion de lui en donner un ; en général chacun a une idée de projet qu'il suffit de faire parler. Le projet se recueille dans un **formulaire Projet, après l'inscription**, avant le début de la cohorte ou au tout début, **jamais dans le formulaire du test de niveau** (les personnes pourraient croire qu'on va leur prendre leur projet).
 6. **B001A ≠ E001A** (voir plus haut).
 7. **École du Mariage** : catégorie Éducation, donc série **E008** (E008A…). L'organisation des écoles et de leurs chaires fait l'objet d'une proposition à part : [`schools/schools-and-chairs.md`](../schools/schools-and-chairs.md).
 
-**Point à confirmer** : l'atelier 05 de communication est-il compté dans les 20 h (4 ateliers de 5 h = 20 h, plus la semaine de démonstrations), ou les 20 h couvrent-elles les 5 ateliers (4 h chacun) ? Le plan suit la première lecture : 4 × 5 h de sprints, plus l'atelier 05.
+## Décision de Nathan (28 décembre 2026) : volume et crédits
+- **20 h encadrées** par module : **5 ateliers de 4 h**, l'atelier 05 de communication compris. Le site, les fiches et les formulaires annoncent déjà 20 h : rien à corriger.
+- **40 h de travail sur le projet** pendant les deux sprints, entre les ateliers.
+- **Un module = 60 h de travail = 2 crédits.** Repères : ECTS, 1 crédit = 25 à 30 h de travail, 60 crédits par an (guide ECTS 2015, p. 10) ; LMD du CAMES, 30 crédits par semestre ; aux États-Unis, 1 credit hour ≈ 45 h (34 CFR 600.2).
+- Ces crédits sont ceux d'AIEB : une université ne les reconnaît qu'avec une convention, ou après l'agrément du ministère visé par Nathan.
 
 ## Le principe commun à tous les modules
 1. **Un parcours = une feuille de route** pour maîtriser un domaine : une série de modules ordonnés, chacun avec une valeur précise et mesurable, comme la série d'anglais E006 (un niveau CECR par module).
@@ -115,7 +119,7 @@ Les chaînes de valeur par niveau (entreprise, puis par équipe ou par rôle, av
 Une modification à la fois, une PR par étape, dans l'ordre du tableau : la série B008 d'abord, car Nathan peut l'animer tout de suite. Chaque fiche est d'abord écrite en Markdown dans ce dépôt (comme T008), puis les PDF sont refaits avec `tools/fiche_module.py` (PR 1), au décor de la saison, et les diapos livrées aussi en Google Slides. Le formulaire Projet est conçu avec la première fiche.
 
 ## Prochaine action
-Fiches B008A et B008B en Markdown, et le modèle du formulaire Projet ; en parallèle, la proposition d'organisation des écoles et des chaires.
+Fiches B04-008A et B04-008B écrites ([`modules/ai-for-enterprises/b008-agile/README.md`](../modules/ai-for-enterprises/b008-agile/README.md)) avec le modèle du formulaire Projet ([`backlog/project-form.md`](project-form.md)), à relire par Nathan. Ensuite : B04-008C1 et B04-008C2, puis le découpage de B001A.
 
 ## Sources
 | Source | Lien | Statut |
@@ -128,4 +132,7 @@ Fiches B008A et B008B en Markdown, et le modèle du formulaire Projet ; en paral
 | Vacanti et Coleman (2020), The Kanban Guide | https://kanbanguides.org/the-kanban-guide/2020.12 | À lire |
 | Rother et Shook (1999), Learning to See: Value Stream Mapping to Add Value and Eliminate Muda, Lean Enterprise Institute | https://www.lean.org/store/book/learning-to-see/ | À lire |
 | Porter (1985), Competitive Advantage: Creating and Sustaining Superior Performance, Free Press (rééd. Simon & Schuster) | https://www.simonandschuster.com/books/Competitive-Advantage/Michael-E-Porter/9780743260879 | À lire |
+| Commission européenne (2015), Guide d'utilisation ECTS | https://education.ec.europa.eu/sites/default/files/document-library-docs/ects-users-guide_fr.pdf | À lire (relecture demandée dans Notion) |
+| CAMES, Manuel LMD | https://www.lecames.org/wp-content/uploads/2023/11/Manuel_LMD_CAMES.pdf | À lire (relecture demandée dans Notion) |
+| 34 CFR 600.2, définition du credit hour | https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-600/subpart-A/section-600.2 | À lire (relecture demandée dans Notion) |
 | Essai DSR ES001A 1226A (modèle de la fiche sujet et du journal) | `es001a-ai-thesis-and-applied-research/docs/method/dsr-trial-1226a.md` | Document interne |
