@@ -1,36 +1,82 @@
 # Les écoles d'AIEB, leurs chaires et leurs modules
 
-> Proposition v0.3 du 27 décembre 2026, à discuter avec Nathan puis avec les responsables d'école et de chaire. Demandes de Nathan, ce jour : organiser les écoles avec leurs chaires et leurs modules, pour que la plateforme en tienne compte ; proposer l'organisation d'ensemble et les profils pour tenir une chaire ; donner la liste d'écoles qui couvre l'ensemble des connaissances, en gardant une approche pratique et un apprentissage par métier.
-> Idée d'origine : IDEA-20261216-0054-14 (AIEB en écoles spécialisées, comme Stanford Online). Chantier lié : [AIEB-CAT-001](../backlog/catalog-redesign-agile-dsr.md). Rien ici ne change un prix, une date ni un formateur.
+> Proposition v0.4 du 28 décembre 2026, à finaliser avec Nathan, puis à passer au fil de la plateforme pour la fin de sa conception. Demandes de Nathan du 27 décembre 2026 : organiser les écoles avec leurs chaires et leurs modules ; proposer l'organisation d'ensemble et les profils pour tenir une chaire ; couvrir l'ensemble des connaissances avec une approche pratique et un apprentissage par métier ; puis des propositions cohérentes sur les six points à discuter, les catégories élargies, plusieurs chaires par école, la boucle de recrutement et les spécialités de l'École du Numérique.
+> Idée d'origine : IDEA-20261216-0054-14. Chantier lié : [AIEB-CAT-001](../backlog/catalog-redesign-agile-dsr.md). Aucun prix ni aucune date ne change tant que Nathan n'a pas validé.
+
+## Ce qui est décidé par Nathan (27 décembre 2026)
+- Une école peut avoir **plusieurs chaires** : une chaire par spécialité, c'est-à-dire par série de modules ou par groupe de séries proches.
+- Les **catégories** peuvent être étendues au-delà de T, B, E et ES si c'est utile.
+- **Augustin Bakari** tient la chaire des **Langues (anglais)**. **Geutan** tient la chaire des **Réseaux**, et se spécialise aussi en cybersécurité.
+- L'École de l'Éducation fait une **veille sur le Levitt Lab**, à partir de sa conversation avec le responsable de l'éducation de Google que Nathan a aimée ([vidéo](https://youtu.be/U-7THjkQdbg)).
+- Les chaires et les mentors sont des **praticiens avérés** (GDE, master, instructeur Cisco agréé, doctorat…), avec des contenus fondés sur la recherche, en vue de l'agrément du ministère de l'Enseignement supérieur (fil de la plateforme, même jour).
 
 ## Le principe
-- **La carte des écoles suit une classification reconnue** : les 11 grands domaines de la classification internationale des domaines d'éducation et de formation de l'UNESCO (CITE-F 2013, en anglais ISCED-F 2013). Ainsi AIEB couvre tout le savoir sans rien inventer, et ses certificats se rattachent à un cadre que les écoles, les universités et les employeurs connaissent.
-- **Une école par grand domaine**, et dans chaque école **une chaire par spécialité**. Une école ouvre avec une seule chaire ; elle en ajoute quand un responsable est trouvé.
-- **Un parcours = un métier** : chaque parcours est la feuille de route pratique d'un métier (ingénieur IA, chef de projet Agile, administrateur réseau…). Un module appartient à une seule école, mais un parcours peut emprunter des modules à plusieurs écoles.
-- **La catégorie ne change pas** : la lettre du code (T, B, E, ES) donne la catégorie et le prix (Technique 120 $, Business 150 $, Éducation 120 $). L'école est un attribut de plus du module, pas un nouveau code.
+- **La carte des écoles suit une classification reconnue** : les 11 grands domaines de la classification de l'UNESCO (CITE-F 2013, en anglais ISCED-F 2013). AIEB couvre ainsi tout le savoir sans rien inventer, et ses certificats se rattachent à un cadre que connaissent universités, employeurs et ministères.
+- **Une école par grand domaine, une chaire par spécialité.** Une école ouvre avec une seule chaire et en ajoute quand un responsable est trouvé.
+- **Un parcours = un métier** : chaque parcours est la feuille de route pratique d'un métier. Un module appartient à une seule école et à une seule chaire, mais un parcours peut emprunter des modules à plusieurs écoles.
+- **La catégorie donne le prix, l'école donne le domaine** : deux attributs différents du module (voir « Les catégories »).
 - **Tous les modules suivent le même format** : 5 ateliers, deux sprints de deux semaines puis l'atelier de communication, un projet pratique par apprenant ; cohortes le premier lundi du mois.
-- **Une école n'ouvre qu'avec une demande réelle** : un responsable de chaire, un premier parcours et un modèle financier prouvé (voir « Créer une école »).
+- **Une école ou une chaire n'ouvre qu'avec une demande réelle** : un responsable, un premier parcours et un modèle financier prouvé.
 
 ## La carte complète des écoles
 
 | Domaine CITE-F | École | Chaires (spécialités) | Exemples de métiers | Modules aujourd'hui | État |
 |---|---|---|---|---|---|
-| 06 | **École du Numérique** | IA (Nathan) · Ingénierie logicielle agentique · Réseaux et infrastructures | Ingénieur IA, data scientist, développeur, administrateur réseau | T001A à T005B, B001A (refondu en B001A1 à A3), B003A/B, B004A/B, B007A, T008A1 à A3 | Ouverte |
+| 06 | **École du Numérique** | Voir le détail plus bas : dix spécialités | Ingénieur IA, data scientist, développeur, administrateur réseau, analyste en cybersécurité | T001A à T005B, B001A (refondu en B001A1 à A3), B003A/B, B004A/B, B007A, T008A1 à A3 | Ouverte |
 | 04 | **École du Management, de la Finance et du Droit** | Agile et gestion de projet · Practical MBA · Finance et marchés · Droit des affaires et du numérique | Chef de projet, Scrum Master, Product Owner, gestionnaire, analyste financier, juriste | B008A, B008B, B008C1, B008C2 | Série B008 en préparation |
 | 02 | **École des Arts, des Lettres et des Langues** | Langues · Arts visuels (design, photographie, vidéo) · Histoire et patrimoine | Enseignant de langue, interprète, graphiste, photographe, vidéaste | E006A1 à E006C2 | Ouverte (chaire des Langues) |
-| 01 | **École de l'Éducation** | IA pour l'éducation · Formation des formateurs et mentors | Enseignant, formateur, ingénieur pédagogique | E001A, E002 (fiches à écrire) | À ouvrir |
+| 01 | **École de l'Éducation** | IA pour l'éducation · Formation des formateurs et mentors · Recherche et mémoires | Enseignant, formateur, ingénieur pédagogique, directeur de mémoires | E001A, E002A (fiches à écrire), ES001A | À ouvrir |
 | — | **École du Mariage** (école propre à AIEB, proche des domaines 09 et 02) | Mariage et vie de couple | Conseiller conjugal, responsable de pastorale familiale | E008A… (à concevoir, avec Wedaya) | À concevoir |
-| 05 | **École des Sciences et des Mathématiques** | Mathématiques et preuves · Sciences naturelles | Analyste, enseignant de sciences, vulgarisateur | Aucun (idées : preuves mathématiques, sciences naturelles) | Candidate |
+| 05 | **École des Sciences et des Mathématiques** | Mathématiques et preuves · Sciences naturelles | Analyste, enseignant de sciences, vulgarisateur | Aucun | Candidate |
 | 03 | **École des Sciences sociales et des Médias** | Communication et journalisme · Économie et politiques publiques · Psychologie | Journaliste, chargé de communication, économiste | Aucun | Candidate |
-| 07 | **École de l'Ingénierie et de la Construction** | Génie mécanique · Bâtiment et matériaux · Énergie | Technicien, ingénieur de maintenance, conducteur de travaux | Aucun (B008C2 Agile for Mechanical Engineering s'y rattache aussi) | Candidate |
+| 07 | **École de l'Ingénierie et de la Construction** | Génie mécanique · Bâtiment et matériaux · Énergie | Technicien, ingénieur de maintenance, conducteur de travaux | Aucun | Candidate |
 | 08 | **École de l'Agriculture et de l'Environnement** | Agriculture et élevage · Environnement | Agronome, technicien agricole, gestionnaire de l'environnement | Aucun | Candidate |
 | 09 | **École de la Santé et du Bien-être** | Santé numérique · Travail social et conseil | Agent de santé, travailleur social | Aucun | Candidate |
 | 10 | **École des Services** | Événementiel et hôtellerie (lien avec Wedaya) · Tourisme · Transport et logistique | Organisateur d'événements, logisticien, guide | Aucun | Candidate |
 | 00 | **École des Compétences essentielles** | Compétences numériques de base · Compétences personnelles (prise de parole, organisation) | Toute personne en reconversion ou en premier emploi | Aucun | Candidate |
 
-Les services d'accompagnement (ES001A, et plus tard l'incubateur) restent **transverses** : ils servent les apprenants de toutes les écoles. ES001A est rattaché à l'École du Numérique tant que ses sujets sont en IA.
+ES001A rejoint l'École de l'Éducation (chaire Recherche et mémoires) : l'accompagnement de mémoire sert des étudiants de tous les domaines, et c'est la première fonction à offrir aux universités. L'incubateur, plus tard, sera un service transverse.
 
-**Ordre d'ouverture proposé** : les écoles qui ont déjà des modules d'abord (Numérique, Arts-Lettres-Langues pour sa chaire des Langues), puis Management avec la série B008, puis l'École du Mariage et l'École de l'Éducation ; les candidates ensuite, chacune quand une chaire et une demande sont là.
+**Ordre d'ouverture** : Numérique et la chaire des Langues d'abord (modules existants), puis Management avec B008, puis Éducation et Mariage ; les candidates ensuite, chacune quand une chaire et une demande sont là.
+
+## Les spécialités de l'École du Numérique
+Domaine CITE-F 06 (technologies de l'information et de la communication). Chaque spécialité est une chaire possible ; deux spécialités proches peuvent partager une chaire au départ.
+
+| Spécialité (chaire) | Exemples de métiers | Modules aujourd'hui | Séries à créer | Responsable |
+|---|---|---|---|---|
+| **IA et science des données** | Ingénieur en apprentissage automatique, data scientist, chercheur en IA | T001A, T002A, T003A, T004A, T004B, T005A, T005B | Vision par ordinateur, traitement du langage, IA générative | Nathan |
+| **IA appliquée aux métiers** | Responsable de la transformation par l'IA, analyste métier | B001A (B001A1 à A3), B003A, B003B, B004A, B004B | IA pour le marketing, pour la santé, pour l'agriculture | Nathan (intérim) |
+| **Ingénierie logicielle agentique** | Développeur, ingénieur logiciel, architecte | B007A | Développement Web et mobile, méthodes formelles et preuves (TLA+, Lean) | Nathan (intérim) |
+| **Réseaux et infrastructures** | Administrateur réseau, ingénieur réseau | T008A1 à T008A3 | CCNP (T008B) | Geutan |
+| **Cybersécurité** | Analyste SOC, pentesteur, auditeur sécurité | Aucun | Fondamentaux de la cybersécurité, sécurité par conception, preuves de sécurité | Geutan (avec les Réseaux au départ) |
+| **Cloud et DevOps** | Ingénieur cloud, ingénieur DevOps, SRE | Aucun | Cloud (Google Cloud, AWS), conteneurs et CI/CD | À pourvoir |
+| **Ingénierie des données** | Ingénieur des données, administrateur de bases de données, analyste BI | Aucun | Bases de données, pipelines de données, tableaux de bord | À pourvoir |
+| **Produit numérique et expérience utilisateur** | Product manager, designer UX/UI | Aucun | Conception d'interfaces, Agentic UX | À pourvoir |
+| **Systèmes embarqués, objets connectés et robotique** | Technicien IoT, roboticien | Aucun | Objets connectés, robotique (en lien avec l'Ingénierie) | À pourvoir |
+| **Technologies financières** | Développeur fintech, analyste en paiements numériques | Aucun | Paiements numériques, monnaie mobile, finance décentralisée | À pourvoir |
+
+Les compétences numériques de base (bureautique, usage d'internet) vont à l'École des Compétences essentielles.
+
+## Les catégories
+La lettre du code reste la clé du prix. On garde les catégories existantes et on en ajoute une par grand domaine nouveau, quand l'école ouvre :
+
+| Lettre | Catégorie | Prix | Statut |
+|---|---|---|---|
+| T | Technique | 120 $ | Existante |
+| B | Business | 150 $ | Existante |
+| E | Éducation | 120 $ | Existante |
+| ES | Service éducatif (accompagnement) | 120 $ (ES001A) | Existante |
+| C | Création (arts, design, médias) | À fixer par Nathan | Proposée, avec la chaire des Arts visuels |
+| S | Sciences et mathématiques | À fixer par Nathan | Proposée, avec l'École des Sciences |
+| I | Ingénierie et construction | À fixer par Nathan | Proposée, avec l'École de l'Ingénierie |
+| G | Agriculture et environnement (green) | À fixer par Nathan | Proposée, avec l'École de l'Agriculture |
+| H | Santé et bien-être (health) | À fixer par Nathan | Proposée, avec l'École de la Santé |
+| V | Services (événementiel, tourisme, logistique) | À fixer par Nathan | Proposée, avec l'École des Services |
+| K | Compétences essentielles (key skills) | À fixer par Nathan | Proposée, avec l'École des Compétences essentielles |
+
+Règle de prix proposée pour une nouvelle catégorie : 120 $ quand le public est surtout fait de particuliers et d'étudiants, 150 $ quand il est surtout fait de professionnels et d'entreprises ; Nathan fixe le prix à l'ouverture.
+
+**Forme des codes** : lettre de catégorie, trois chiffres pour la série, puis une lettre (et un chiffre si la série a des niveaux), comme T001A, E006A1, T008A2. Les codes sans lettre finale prennent un A : T002 devient T002A, T003 devient T003A, E002 devient E002A, BWS001 devient BWS001A. Le site, les tests de niveau et la plateforme gardent l'ancien code comme alias, pour que les anciens liens marchent.
 
 ## L'organisation d'ensemble
 
@@ -51,93 +97,150 @@ Les services d'accompagnement (ES001A, et plus tard l'incubateur) restent **tran
 flowchart TB
     A["Direction d'AIEB"] --> B["Conseil académique"]
     B --> C["École (un grand domaine)"]
-    C --> D["Chaire (une spécialité)"]
+    C --> D["Chaires (une par spécialité)"]
     D --> E["Parcours (un métier)"]
     E --> F["Module : code, catégorie, prix"]
     F --> G["Formateur et mentors"]
     F --> H["Cohortes du premier lundi"]
     I["Finance, communication, opérations, plateforme"] -.->|Servent toutes les écoles| B
-    J["Services d'accompagnement"] -.->|Transverses| C
     classDef coral fill:#fbe3d6,stroke:#e8a387,color:#3d2b22
     classDef green fill:#e3f1e3,stroke:#9cc79c,color:#22362a
     classDef lavender fill:#ebe6f7,stroke:#b5a8dc,color:#2c2840
     class A,B coral
     class C,D,E green
-    class F,G,H,I,J lavender
+    class F,G,H,I lavender
 ```
 
-### Le rythme
-- **Chaque chaire tient une revue toutes les deux semaines**, au rythme des sprints : où en sont les cohortes, ce que disent les apprenants, ce qu'il faut ajuster.
-- **Le conseil académique se réunit aussi toutes les deux semaines**, en court, et décide avant chaque premier lundi quelles cohortes ouvrent.
-- Les comptes rendus vont dans Notion et dans le dépôt de l'école, pour que tout reparte à froid.
-
-### Qui valide quoi (proposition pour la matrice de la plateforme)
+### Qui valide quoi (pour la matrice de la plateforme)
 | Décision | Propose | Valide | Informé |
 |---|---|---|---|
 | Ouvrir ou fermer une école ou une chaire | Conseil académique | Nathan | Toute l'équipe |
 | Nommer un responsable d'école ou de chaire | Nathan | Nathan, avec le modèle financier de la finance | Conseil académique |
 | Créer un module ou changer une fiche | Responsable de chaire | Conseil académique | Communication, opérations |
-| Prix d'un module | Règle par catégorie | Nathan (seulement pour une exception) | Finance, communication |
+| Prix d'un module | Règle par catégorie | Nathan (seulement pour une exception ou une nouvelle catégorie) | Finance, communication |
 | Choisir le formateur d'un module | Responsable de chaire | Responsable de chaire, avec la preuve financière de la finance | Opérations |
 | Ouvrir une cohorte | Opérations | Responsable de chaire | Formateur, communication |
 | Délivrer un certificat | Formateur | Responsable de chaire | Apprenant |
 
-### Créer une école
-Une école candidate devient une école quand trois conditions sont réunies :
-1. **Un responsable de chaire** retenu, avec le profil ci-dessous.
-2. **Un premier parcours métier** d'au moins deux modules au format commun, avec un formateur pour chacun.
-3. **Un modèle financier et sa preuve**, qui montrent que l'école tient avec la trésorerie, comme pour tout recrutement (règle de Nathan, 27 décembre 2026).
+## La boucle de recrutement
+Elle réunit ce qui existe déjà : le parcours de carrière validé le 2 décembre 2026 (alumni, mentor pair, mentor de série, formateur), l'idée de départ de garder les meilleurs diplômés pour animer les cohortes où ils se sont distingués, la règle des mentors (un module gratuit gagné par module animé), les RH agentiques du 27 décembre (profils vivants, tests par rôle, preuve financière avant chaque recrutement) et les profils de praticiens avérés du document d'architecture.
+
+```mermaid
+%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "lineColor": "#9e9e9e", "fontFamily": "Inter, sans-serif"}}}%%
+flowchart LR
+    A["Apprenant"] --> B["Alumni certifié"]
+    B --> C["Mentor pair"]
+    C --> D["Mentor de série"]
+    D --> E["Formateur"]
+    E --> F["Responsable de chaire"]
+    X["Praticien avéré venu de l'extérieur"] -.->|Test et cohorte d'essai| E
+    P["Profil vivant de la chaire"] -.->|Besoin constaté| X
+    E -->|Retours des cohortes| P
+    classDef coral fill:#fbe3d6,stroke:#e8a387,color:#3d2b22
+    classDef green fill:#e3f1e3,stroke:#9cc79c,color:#22362a
+    classDef lavender fill:#ebe6f7,stroke:#b5a8dc,color:#2c2840
+    class A,B coral
+    class C,D,E,F green
+    class X,P lavender
+```
+
+1. **Le vivier interne** : les meilleurs alumni de chaque module sont invités comme mentors pairs, puis mentors de série ; un mentor gagne un module gratuit par module animé.
+2. **L'entrée externe** : quand le profil vivant d'une chaire montre un besoin que le vivier ne couvre pas, la chaire cherche un praticien avéré.
+3. **Le même filtre pour tous** : test de recrutement personnalisé pour le rôle (culture Agile, DSR, relecture du travail d'un agent, cas pratique de la spécialité), puis une cohorte d'essai comme formateur.
+4. **La preuve avant la nomination** : modèle financier et preuve validés par la finance ; nomination par Nathan, inscrite dans `aieb-human-resources`.
+5. **La boucle se referme** : les retours des cohortes mettent à jour le profil vivant de la chaire, qui dit qui recruter ensuite.
 
 ## Les profils pour tenir une chaire
 
-### Le socle commun à toutes les chaires
-- **Expertise de terrain** dans la spécialité, prouvée par des réalisations et non seulement par des diplômes : le métier s'apprend auprès de ceux qui l'exercent.
+### Le socle commun
+- **Praticien avéré** dans la spécialité, avec des titres vérifiables (lien public de vérification, ou copie du diplôme gardée dans le Drive privé) : le métier s'apprend auprès de ceux qui l'exercent.
 - **Pratique réelle de l'Agile** (Scrum ou Kanban) : compétence obligatoire au recrutement chez AIEB.
-- **Connaissance de la Design Science Research** et de l'accompagnement orienté projet, comme dans ES001A : guider chaque apprenant sur son propre projet.
-- **Capacité à enseigner et à mentorer** : avoir animé des formations, savoir faire parler un apprenant de son idée de projet.
+- **Connaissance de la Design Science Research** et de l'accompagnement orienté projet, comme dans ES001A.
+- **Capacité à enseigner et à mentorer**, et à fonder ses contenus sur des sources publiques et sûres.
 - **Aisance avec le travail agentique** : travailler avec Lora et les agents de la plateforme, relire ce qu'ils produisent.
-- **Rigueur et confidentialité** : protéger les données et les projets des apprenants, citer ses sources.
-- **Un parcours dans AIEB de préférence** : avoir animé au moins une cohorte comme formateur avant de tenir une chaire.
+- **Rigueur et confidentialité** : protéger les données et les projets des apprenants.
+- **De préférence**, une cohorte animée dans AIEB avant de tenir une chaire.
 
-Un **responsable d'école** a en plus l'expérience de diriger une équipe et de bâtir une offre de formation sur plusieurs spécialités.
+Un **responsable d'école** a en plus l'expérience de diriger une équipe et de bâtir une offre sur plusieurs spécialités. Un **responsable de chaire** a un doctorat dans le domaine, ou un master avec plusieurs années de pratique documentée (repère du document d'architecture, à confronter aux critères du ministère).
 
-### Les profils des chaires à pourvoir en premier
-| Chaire | Qualifications attendues |
+### Les titres attendus par chaire
+Mêmes repères que le document d'architecture de la plateforme, complétés pour les chaires qu'il ne couvrait pas.
+
+| Chaire | Titres et expérience attendus |
 |---|---|
-| **IA** (Numérique, Nathan) | Ingénierie de l'apprentissage automatique et des agents, recherche appliquée (DSR), conception de modules techniques et d'entreprise |
-| **Réseaux et infrastructures** (Numérique) | Certifié CCNA au moins, CCNP de préférence, expérience d'administration de réseaux d'entreprise, idéalement instructeur Cisco Networking Academy |
-| **Agile et gestion de projet** (Management) | Praticien Agile confirmé, idéalement certifié (Scrum Master, Product Owner ou Kanban), expérience de conduite de projets en organisation ; pour les modules Agile par secteur, un co-formateur du secteur (RH, génie mécanique…) |
-| **Practical MBA** (Management) | Formation en management ou MBA, expérience de direction d'entreprise, capacité à traiter l'entreprise de l'apprenant comme un projet de recherche appliquée |
-| **Langues** (Arts, Lettres et Langues) | Enseignant de langue étrangère formé au cadre CECR, avec une certification d'enseignement (par exemple CELTA ou TEFL pour l'anglais), expérience de préparation aux examens et aux usages professionnels |
-| **Mariage** (École du Mariage) | Expérience reconnue de l'accompagnement des couples (pastorale, conseil conjugal), adhésion à la vision du mariage centré sur Jésus portée par l'école, aptitude à travailler avec le partenaire envisagé et avec Wedaya, discrétion absolue sur la vie des couples |
-| **IA pour l'éducation** (Éducation) | Enseignant ou ingénieur pédagogique qui utilise l'IA en classe, expérience de formation de formateurs |
+| IA et science des données, IA appliquée | Doctorat ou master en IA, Google Developer Expert en apprentissage automatique, rang Expert ou plus sur Kaggle, publications |
+| Ingénierie logicielle agentique | Master en informatique ou expérience documentée de livraison logicielle, contributions publiques (code, articles) |
+| Réseaux et infrastructures | Instructeur agréé de la Cisco Networking Academy avec au moins le CCNA ; CCNP ou CCIE pour la chaire |
+| Cybersécurité | CISSP, OSCP ou ISO 27001 Lead Auditor |
+| Cloud et DevOps | Certification professionnelle AWS, Google Cloud ou Azure, ou un titre communautaire comme AWS Hero ou Microsoft MVP |
+| Agile et gestion de projet | Certifications Scrum.org (PSM, PSPO), PMP ou SAFe, et des projets menés |
+| Practical MBA, Finance | MBA ou master en gestion ou en finance, et une entreprise créée ou dirigée |
+| Langues | Enseignant formé au cadre CECR, certification d'enseignement (par exemple CELTA ou TEFL pour l'anglais) |
+| Éducation, Recherche et mémoires | Master en sciences de l'éducation ou diplôme d'enseignant ; doctorat et direction de mémoires pour la recherche |
+| Mariage | Expérience reconnue de l'accompagnement des couples (pastorale, conseil conjugal), adhésion à la vision de l'école, définie avec Wedaya, discrétion absolue |
+| Écoles candidates | Le socle commun, plus un professionnel en exercice du métier visé, avec des réalisations vérifiables |
 
-Pour les écoles candidates, le profil suit le même modèle : le socle commun, plus un professionnel en exercice du métier visé (par exemple un agronome pour l'Agriculture, un ingénieur de maintenance pour l'Ingénierie), avec des réalisations vérifiables.
+Pour Augustin et Geutan, nommés par Nathan, on rassemble leurs titres dans leur dossier du personnel ; ce qui manque au repère devient un objectif de développement daté, pas un frein à leur nomination. Geutan est aussi inscrit à l'accompagnement ES001A : ses deux rôles restent séparés dans la plateforme (aieb-classroom pour l'apprenant, aieb-office pour la chaire).
 
-### Comment recruter un responsable de chaire
-1. **Un profil vivant** par chaire, tenu à jour selon les besoins constatés (règle de Nathan).
-2. **Un test de recrutement personnalisé** pour le rôle et ses workflows : culture Agile, connaissance DSR, cas pratique de la spécialité.
-3. **Une cohorte d'essai** comme formateur dans l'école, suivie par Nathan.
-4. **La preuve financière** avant la nomination, avec la finance.
-5. **La nomination** par Nathan, inscrite dans `aieb-human-resources` (fiche de poste, équipe GitHub, accès de la plateforme).
+## Les réponses aux six points à discuter (propositions)
 
-Pistes, à confirmer par Nathan : Augustin Bakari, déjà formateur d'anglais et de réseaux, pourrait tenir à titre provisoire la chaire des Langues ou celle des Réseaux. Les autres chaires restent à pourvoir ; Nathan les tient par intérim s'il le souhaite.
+### 1. Noms affichés des écoles et traduction
+Le nom affiché suit la langue de l'apprenant (français par défaut) ; le code et le dossier restent en anglais. Les autres langues de la plateforme s'ajoutent par le module Langue.
+
+| Dossier (code) | Français | English | Español |
+|---|---|---|---|
+| `digital` | École du Numérique | School of Digital Technology | Escuela de Tecnología Digital |
+| `management` | École du Management, de la Finance et du Droit | School of Management, Finance and Law | Escuela de Gestión, Finanzas y Derecho |
+| `arts-languages` | École des Arts, des Lettres et des Langues | School of Arts, Humanities and Languages | Escuela de Artes, Humanidades e Idiomas |
+| `education` | École de l'Éducation | School of Education | Escuela de Educación |
+| `marriage` | École du Mariage | School of Marriage | Escuela del Matrimonio |
+| `sciences` | École des Sciences et des Mathématiques | School of Sciences and Mathematics | Escuela de Ciencias y Matemáticas |
+| `social-sciences-media` | École des Sciences sociales et des Médias | School of Social Sciences and Media | Escuela de Ciencias Sociales y Medios |
+| `engineering` | École de l'Ingénierie et de la Construction | School of Engineering and Construction | Escuela de Ingeniería y Construcción |
+| `agriculture-environment` | École de l'Agriculture et de l'Environnement | School of Agriculture and Environment | Escuela de Agricultura y Medio Ambiente |
+| `health` | École de la Santé et du Bien-être | School of Health and Wellbeing | Escuela de Salud y Bienestar |
+| `services` | École des Services | School of Services | Escuela de Servicios |
+| `essential-skills` | École des Compétences essentielles | School of Essential Skills | Escuela de Competencias Esenciales |
+
+### 2. B001A, B003 et B004
+Ils restent à l'**École du Numérique**, chaire **IA appliquée aux métiers** : ce sont des modules d'IA, que la chaire IA sait tenir à jour. L'École du Management les **emprunte** dans ses parcours métier, par exemple « Responsable RH augmenté par l'IA » (B008C1, B003A, B003B) ou « Directeur financier augmenté par l'IA » (B004A, B004B). Leur catégorie (B, 150 $) ne change pas.
+
+### 3. Qui tient chaque école et chaque chaire
+| École | Responsable d'école | Chaires et responsables |
+|---|---|---|
+| Numérique | Nathan | IA et science des données, IA appliquée, Ingénierie logicielle agentique : Nathan · Réseaux et infrastructures, Cybersécurité : Geutan |
+| Management, Finance et Droit | Nathan (intérim) | Agile et gestion de projet : Nathan · Practical MBA : Nathan (après son MBA) |
+| Arts, Lettres et Langues | Augustin (intérim, à confirmer) | Langues (anglais) : Augustin |
+| Éducation | Nathan (intérim) | Recherche et mémoires (ES001A) : Nathan · IA pour l'éducation : à pourvoir |
+| Mariage | À pourvoir (Nathan porte le cadrage avec Wedaya) | Mariage et vie de couple : à pourvoir |
+
+Le cumul est permis au départ ; sa limite est le nombre de cohortes que Nathan peut animer chaque mois, à chiffrer par la finance dans le modèle de rémunération. Chaque chaire tenue par intérim a un profil vivant ouvert, pour la confier dès qu'un praticien est trouvé.
+
+### 4. Rythme du conseil académique
+- **Toutes les deux semaines**, au rythme des sprints, en court : la revue de chaque chaire remonte au conseil.
+- **Le conseil qui précède le premier lundi du mois** décide quelles cohortes ouvrent.
+- Entre deux réunions, chaque chaire pose une note de sprint dans Notion ; Lora prépare l'ordre du jour à partir de ces notes et des mesures de la plateforme.
+
+### 5. Statut et rémunération des responsables
+- **Statut** : prestataire indépendant, comme le formateur (contrat type `aieb-legal`, v0.1), avec une **annexe Chaire** : missions, durée renouvelable, objectifs, confidentialité et propriété intellectuelle.
+- **Rémunération** : le responsable est d'abord payé comme formateur, au barème d'`aieb-finance`, pour les cohortes qu'il anime. S'y ajoute une **part de chaire** sur le net des cohortes de sa chaire animées par d'autres, pour qu'il ait intérêt à faire grandir sa chaire ; un responsable d'école a une part plus petite sur le net de son école.
+- **Taux** : aucun taux n'est fixé ici. La finance les calcule dans le modèle de rémunération, avec leur preuve, pour qu'aucune part ne fasse perdre d'argent à AIEB ou au formateur ; Merveille et Nathan valident.
+
+### 6. E002
+Oui, **E002A**, comme E001A. La règle vaut pour tout le catalogue (voir « Forme des codes ») : T002A, T003A, BWS001A, avec l'ancien code gardé comme alias.
+
+## Veille
+- **École de l'Éducation** : suivre les travaux du Levitt Lab sur l'avenir de l'éducation. La vidéo citée par Nathan semble être la conversation entre l'économiste Steve Levitt et Ben Gomes, technologue en chef de Google pour l'éducation ; à confirmer en la regardant.
 
 ## Ce que la plateforme doit prévoir
-- Les entités **École** (rattachée à un domaine CITE-F), **Chaire**, **Parcours métier** et **Module** ; un module porte son école, sa chaire et sa catégorie, et son prix suit la catégorie.
-- Les rôles de **responsable d'école** et de **responsable de chaire**, et le **conseil académique**, dans la matrice de responsabilité et de validation (tableau « Qui valide quoi »).
-- Le **format commun** des modules (5 ateliers, deux sprints, atelier de communication) et le **formulaire Projet** après l'inscription.
-- Des écoles et des chaires qui s'ajoutent sans changer le code, comme les langues de la plateforme.
-
-## À discuter avec Nathan
-1. Les noms affichés des écoles, et leur traduction dans les langues de la plateforme.
-2. Le rattachement de B001A, B003 et B004 (IA pour les entreprises, les RH, la finance) : École du Numérique, comme proposé, ou École du Management.
-3. Qui tient chaque école et chaque chaire, et si une même personne peut en tenir plusieurs au départ.
-4. Le rythme du conseil académique : toutes les deux semaines, ou une fois par mois avant l'ouverture des cohortes.
-5. Le statut et la rémunération des responsables d'école et de chaire, à établir dans `aieb-finance` avec leur preuve.
-6. E002 (IA pour les apprenants) : code E002A, comme E001A ?
+- Les entités **École** (rattachée à un domaine CITE-F, nom traduit), **Chaire**, **Parcours métier** et **Module** ; un module porte son école, sa chaire et sa catégorie, et son prix suit la catégorie.
+- Une table des **catégories** qui s'étend sans changer le code, et des **alias de codes** pour les anciens codes.
+- Les rôles de **responsable d'école**, de **responsable de chaire** et le **conseil académique** dans la matrice de validation (tableau « Qui valide quoi »), avec le cloisonnement aieb-classroom et aieb-office pour une même personne qui est apprenant et responsable.
+- La **boucle de recrutement** : profils vivants par chaire, tests par rôle, vivier d'alumni et de mentors, preuve financière avant nomination.
+- Le **format commun** des modules et le **formulaire Projet** après l'inscription.
 
 ## Sources
 | Source | Lien | Statut |
 |---|---|---|
-| UNESCO Institute for Statistics (2014), International Standard Classification of Education: Fields of Education and Training 2013 (ISCED-F 2013) | https://unstats.un.org/unsd/classifications/Family/Detail/1046 | À lire ; liste des 11 grands domaines vérifiée sur la fiche d'Eurostat (https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/44322.pdf) |
+| UNESCO Institute for Statistics (2014), ISCED Fields of Education and Training 2013 (ISCED-F 2013) | https://unstats.un.org/unsd/classifications/Family/Detail/1046 | À lire ; liste des 11 grands domaines vérifiée sur la fiche d'Eurostat (https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/44322.pdf) |
+| Document d'architecture de la plateforme AIEB (profils des mentors et des responsables de chaire) | https://claude.ai/artifact/R2KoEtGReuo4xwFuuRZoM7 | Document interne |
