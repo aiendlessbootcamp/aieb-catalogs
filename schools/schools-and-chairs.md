@@ -296,7 +296,7 @@ Les numéros de série actuels sont gardés pour que l'équipe et les anciens ap
 | E006A1 à E006C2 | Anglais, du A1 au C2 | E02-006A1 à E02-006C2 |
 | E008A… | École du Mariage (à concevoir) | E20-008A… |
 | ES001A | Accompagnement de mémoire | E01-S001A |
-| BWS001 | Everyone Can Cook AI | B06-P001A (école à confirmer) |
+| BWS001 | Everyone Can Cook AI | B06-P001A (École du Numérique, confirmée par Nathan) |
 
 **Mise en place** : la plateforme porte les nouveaux codes dès son lancement ; le site, la boutique Fondeka et les formulaires Tally gardent les anciens codes comme alias jusqu'à la fin de leur usage. Aucun certificat déjà délivré ne change.
 ## Veille
