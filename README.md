@@ -19,6 +19,8 @@ Nos parcours d'apprentissage sont structurés en trois piliers fondamentaux :
 - t003-data-science : Science des données et méthodes analytiques
 - t004-ai-with-tensorflow : Apprentissage automatique avec TensorFlow
 - t005-ai-with-pytorch : Apprentissage profond avec PyTorch
+- t008-ccna : Série CCNA en 3 modules de réseaux, du CCNA 1 au CCNA 3
+  - T008A1 Les fondamentaux des réseaux · T008A2 Commutation, routage et sans-fil · T008A3 Réseaux d'entreprise, sécurité et automatisation
 
 #### Piliers Entreprises (ai-for-enterprises)
 - b001-ai-adoption-for-enterprises : Stratégie d'adoption de l'intelligence artificielle en milieu professionnel
