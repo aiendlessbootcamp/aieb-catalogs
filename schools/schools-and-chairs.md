@@ -13,6 +13,7 @@
 - **John** est candidat suivi pour la chaire **Produit numérique et expérience utilisateur** : ingénierie logicielle à la faculté des sciences informatiques de l'UDBL, spécialisé en design UI/UX (Figma, Tailwind) comme webmaster (28 décembre 2026).
 - **AIEB fonctionne comme une entreprise tech** : les écoles sont ses branches par domaine, les chaires ses **départements de R&D**. Chaque chaire offre des **services au public, aux entreprises et aux gouvernements**, et **contribue à la recherche**. Un responsable d'école ou de chaire est donc **un scientifique qui pratique la méthode scientifique et publie régulièrement** dans son domaine, comme Nathan avec AI Agentic Labs (28 décembre 2026). Voir « Chaque chaire, un département de R&D ».
 - La chaire **Arts visuels, design et médias** développe ses premiers modules dès maintenant, avec les praticiens proposés par Nathan (voir `modules/arts-languages/c02-visual-arts-design-media/README.md`).
+- **Toutes les chaires de l'École du Numérique sont ouvertes**, avec les modules nécessaires par chaire (`modules/digital/README.md`) ; le site sera mis à jour avec l'approche par écoles après la révision de Nathan (28 décembre 2026).
 - Chaires (28 décembre 2026, messages de Nathan) : **Finance et marchés**, candidats suivis Merveille en tête, puis Andy et Bitrice ; **Droit des affaires et du numérique**, Gracia, avocate d'AIEB, retenue par Nathan ; **Mathématiques et statistiques**, tenue par Nathan, qui enseigne les trois séries et démarre avec les chaires du Numérique ; **Physique et chimie**, Jonathan, candidat suivi. Coordonnées et diplômes restent hors de Git.
 - L'École de l'Éducation fait une **veille sur le Levitt Lab**, à partir de sa conversation avec le responsable de l'éducation de Google que Nathan a aimée ([vidéo](https://youtu.be/U-7THjkQdbg)).
 - Les chaires et les mentors sont des **praticiens avérés** (GDE, master, instructeur Cisco agréé, doctorat…), avec des contenus fondés sur la recherche, en vue de l'agrément du ministère de l'Enseignement supérieur (fil de la plateforme, même jour).
@@ -48,6 +49,8 @@ ES001A rejoint l'École de l'Éducation (chaire Recherche et mémoires) : l'acco
 
 ## Les spécialités de l'École du Numérique
 Domaine CITE-F 06 (technologies de l'information et de la communication). Chaque spécialité est une chaire possible ; deux spécialités proches peuvent partager une chaire au départ.
+
+**Les dix chaires sont ouvertes** (décision de Nathan du 28 décembre 2026) : chacune a sa liste de modules dans `modules/digital/README.md` (25 nouveaux modules, à relire). Ouvrir une chaire ne nomme pas son responsable : les chaires vacantes restent portées par la Direction jusqu'à la preuve du plan de validation.
 
 | Spécialité (chaire) | Exemples de métiers | Modules aujourd'hui | Séries à créer | Responsable |
 |---|---|---|---|---|
