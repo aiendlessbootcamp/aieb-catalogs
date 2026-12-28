@@ -27,6 +27,7 @@ Nos parcours d'apprentissage sont structurés en trois piliers fondamentaux :
 - b007-agentic-software-engineering : Transformation de l'ingénierie logicielle par les agents intelligents
 - b008-agile : Série Agile (B04-008A Gestion de projet Agile, B04-008B Développement logiciel Agile ; B04-008C1 et C2 à écrire), 150 $ par module, 20 h et 2 crédits
 - practical-mba : parcours Practical MBA pour dirigeants (B06-001A, B06-004A, puis B06-009A marketing, B06-010A relation client, B06-011A organisation du dirigeant), 150 $ par module, 20 h et 2 crédits, v0.1 à relire
+- sciences/n05-mathematics-statistics : chaire Mathématiques et statistiques (Nathan), séries N05-001A Mathématiques pour l'IA, N05-002A Statistiques appliquées, N05-003A Preuves formelles avec Lean, v0.1 à relire, prix de la catégorie N à fixer
 
 #### Piliers Éducation (ai-for-education)
 - e001-ai-for-educators : Intégration de l'intelligence artificielle pour les enseignants et formateurs

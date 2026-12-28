@@ -13,6 +13,7 @@
 - **John** est candidat suivi pour la chaire **Produit numérique et expérience utilisateur** : ingénierie logicielle à la faculté des sciences informatiques de l'UDBL, spécialisé en design UI/UX (Figma, Tailwind) comme webmaster (28 décembre 2026).
 - **AIEB fonctionne comme une entreprise tech** : les écoles sont ses branches par domaine, les chaires ses **départements de R&D**. Chaque chaire offre des **services au public, aux entreprises et aux gouvernements**, et **contribue à la recherche**. Un responsable d'école ou de chaire est donc **un scientifique qui pratique la méthode scientifique et publie régulièrement** dans son domaine, comme Nathan avec AI Agentic Labs (28 décembre 2026). Voir « Chaque chaire, un département de R&D ».
 - La chaire **Arts visuels, design et médias** développe ses premiers modules dès maintenant, avec les praticiens proposés par Nathan (voir `modules/arts-languages/c02-visual-arts-design-media/README.md`).
+- Chaires (28 décembre 2026, messages de Nathan) : **Finance et marchés**, candidats suivis Merveille en tête, puis Andy et Bitrice ; **Droit des affaires et du numérique**, Gracia, avocate d'AIEB, retenue par Nathan ; **Mathématiques et statistiques**, tenue par Nathan, qui enseigne les trois séries et démarre avec les chaires du Numérique ; **Physique et chimie**, Jonathan, candidat suivi. Coordonnées et diplômes restent hors de Git.
 - L'École de l'Éducation fait une **veille sur le Levitt Lab**, à partir de sa conversation avec le responsable de l'éducation de Google que Nathan a aimée ([vidéo](https://youtu.be/U-7THjkQdbg)).
 - Les chaires et les mentors sont des **praticiens avérés** (GDE, master, instructeur Cisco agréé, doctorat…), avec des contenus fondés sur la recherche, en vue de l'agrément du ministère de l'Enseignement supérieur (fil de la plateforme, même jour).
 
@@ -33,7 +34,7 @@
 | 02 | **École des Arts, des Lettres et des Langues** | Langues · Arts visuels, design et médias · Musique et arts de la scène · Humanités | Enseignant de langue, interprète, graphiste, photographe, vidéaste | E006A1 à E006C2 | Ouverte (chaire des Langues) |
 | 01 | **École de l'Éducation** | IA pour l'éducation · Formation des formateurs et mentors · Recherche et mémoires | Enseignant, formateur, ingénieur pédagogique, directeur de mémoires | E001A, E002 (fiche à écrire), ES001A | À ouvrir |
 | — | **École du Mariage** (école propre à AIEB, proche des domaines 09 et 02) | Préparation au mariage · Vie de couple et famille · Restauration et nouveau départ | Conseiller conjugal, responsable de pastorale familiale | E008A… (à concevoir, avec Wedaya) | À concevoir |
-| 05 | **École des Sciences et des Mathématiques** | Mathématiques et statistiques · Physique et chimie · Sciences de la vie et de l'environnement | Analyste, enseignant de sciences, vulgarisateur | Aucun | Candidate |
+| 05 | **École des Sciences et des Mathématiques** | Mathématiques et statistiques · Physique et chimie · Sciences de la vie et de l'environnement | Analyste, enseignant de sciences, vulgarisateur | Séries N05-001 à N05-003 en préparation | Ouvre avec la chaire Mathématiques et statistiques (Nathan) |
 | 03 | **École des Sciences sociales et des Médias** | Économie et politiques publiques · Psychologie et sociologie · Journalisme et communication · Information et archives numériques | Journaliste, chargé de communication, économiste | Aucun | Candidate |
 | 07 | **École de l'Ingénierie et de la Construction** | Génie électrique, énergie et automatisme · Génie mécanique et maintenance · Mines, procédés et transformation · Architecture, bâtiment et génie civil | Technicien, ingénieur de maintenance, conducteur de travaux | Aucun | Candidate |
 | 08 | **École de l'Agriculture et de l'Environnement** | Agriculture et agrobusiness · Forêts et environnement · Pêche et aquaculture · Santé animale | Agronome, technicien agricole, gestionnaire de l'environnement | Aucun | Candidate |
@@ -93,14 +94,14 @@ Chaque chaire couvre une spécialité, rattachée à un ou plusieurs domaines d�
 | Chaire | Domaine CITE-F | Métiers | Modules aujourd'hui | Séries à créer |
 |---|---|---|---|---|
 | **Management et Agile** | 0413, 0414, 0417 | Chef de projet, Scrum Master, Product Owner, manager, responsable marketing | B04-008A, B04-008B (fiches écrites), B04-008C1, C2 | Parcours Practical MBA (`modules/ai-for-enterprises/practical-mba/README.md`), puis les modules tirés du MBA de Nathan |
-| **Finance et marchés** | 0411, 0412 | Comptable, analyste financier, gestionnaire de banque ou d'assurance | Aucun (B06-004A/B, IA pour la finance, sont empruntés au Numérique) | Comptabilité et fiscalité pratiques, finance d'entreprise |
-| **Droit des affaires et du numérique** | 0421 | Juriste d'entreprise, conseiller en conformité | Aucun | Droit des sociétés OHADA, protection des données, droit de l'IA |
+| **Finance et marchés** | 0411, 0412 | Comptable, analyste financier, gestionnaire de banque ou d'assurance | Aucun (B06-004A/B, IA pour la finance, sont empruntés au Numérique) | Comptabilité et fiscalité pratiques, finance d'entreprise · *Candidats suivis : Merveille (finance d'AIEB), Andy (finance et comptabilité, comptable et auditeur), Bitrice (master en gestion et ingénierie financière, cabinet d'audit)* |
+| **Droit des affaires et du numérique** | 0421 | Juriste d'entreprise, conseiller en conformité | Aucun | Droit des sociétés OHADA, protection des données, droit de l'IA · *Retenue par Nathan : Gracia (licence en droit, avocate au barreau de Lubumbashi)* |
 
 ### 05 · École des Sciences et des Mathématiques
 | Chaire | Domaine CITE-F | Métiers | Modules aujourd'hui | Séries à créer |
 |---|---|---|---|---|
-| **Mathématiques et statistiques** | 054 | Statisticien, analyste, enseignant de mathématiques | Aucun | Mathématiques pour l'IA, statistiques appliquées, preuves formelles (Lean) |
-| **Physique et chimie** | 053 | Technicien de laboratoire, enseignant de sciences | Aucun | Physique et chimie par la simulation |
+| **Mathématiques et statistiques** | 054 | Statisticien, analyste, enseignant de mathématiques | Aucun | **Nathan** tient la chaire. Trois séries : Mathématiques pour l'IA, Statistiques appliquées, Preuves formelles avec Lean (`modules/sciences/n05-mathematics-statistics/README.md`) ; elle démarre avec les chaires du Numérique |
+| **Physique et chimie** | 053 | Technicien de laboratoire, enseignant de sciences | Aucun | Physique et chimie par la simulation, valorisation des déchets · *Candidat suivi : Jonathan (chimie, polytechnique de l'UNILU ; transformation des déchets plastiques en pavés durables)* |
 | **Sciences de la vie et de l'environnement** | 051, 052 | Biologiste, technicien de l'environnement | Aucun | Bio-informatique, suivi environnemental par les données |
 
 ### 06 · École du Numérique
@@ -351,7 +352,7 @@ Ils restent à l'**École du Numérique**, chaire **IA appliquée aux métiers**
 | École | Responsable d'école | Chaires et responsables |
 |---|---|---|
 | Numérique | Nathan | IA et science des données, IA appliquée : Nathan · Technologies financières : Nathan à partir de 2027 · Ingénierie logicielle agentique : vacante · Réseaux et infrastructures, Cybersécurité : vacantes, candidat suivi Geutan · Cloud et DevOps : vacante, candidat suivi Maurice · Produit numérique et UX : vacante, candidat suivi John |
-| Management, Finance et Droit | Direction (Nathan) | Management et Agile : vacante (Nathan anime la série B04-008 ; Practical MBA après son MBA) · Finance et marchés : vacante · Droit des affaires et du numérique : vacante |
+| Management, Finance et Droit | Direction (Nathan) | Management et Agile : vacante (Nathan anime la série B04-008 ; Practical MBA après son MBA) · Finance et marchés : vacante, candidats suivis Merveille (en tête), Andy, Bitrice · Droit des affaires et du numérique : Gracia, retenue par Nathan |
 | Arts, Lettres et Langues | Direction (Nathan) | Langues (anglais) : vacante, candidat suivi Augustin · Arts visuels, design et médias : vacante, sept praticiens proposés par Nathan · Musique, Humanités : vacantes |
 | Éducation | Nathan | IA pour l'éducation, Formation des formateurs et mentors, Recherche et mémoires (E01-S001A) : Nathan |
 | Écoles candidates (00, 03, 05, 07, 08, 09, 10) | Direction (Nathan) | Toutes vacantes, voir « Les chaires de chaque école » |
