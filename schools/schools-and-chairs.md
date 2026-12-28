@@ -51,7 +51,7 @@ Domaine CITE-F 06 (technologies de l'information et de la communication). Chaque
 | Spécialité (chaire) | Exemples de métiers | Modules aujourd'hui | Séries à créer | Responsable |
 |---|---|---|---|---|
 | **IA et science des données** | Ingénieur en apprentissage automatique, data scientist, chercheur en IA | T001A, T002, T003, T004A, T004B, T005A, T005B | Vision par ordinateur, traitement du langage, IA générative | Nathan |
-| **IA appliquée aux métiers** | Responsable de la transformation par l'IA, analyste métier | B001A (B001A1 à A3), B003A, B003B, B004A, B004B | IA pour le marketing, pour la santé, pour l'agriculture | Nathan (chaire IA) |
+| **IA appliquée aux métiers** | Responsable de la transformation par l'IA, analyste métier | B001A (B001A1 à A3), B003A, B003B, B004A, B004B, B06-009A, B06-010A, B06-011A (nouveaux, parcours Practical MBA) | IA pour le marketing, pour la santé, pour l'agriculture | Nathan (chaire IA) |
 | **Ingénierie logicielle agentique** | Développeur, ingénieur logiciel, architecte | B007A | Développement Web et mobile, méthodes formelles et preuves (TLA+, Lean) | Vacante, portée par la Direction |
 | **Réseaux et infrastructures** | Administrateur réseau, ingénieur réseau | T008A1 à T008A3 | CCNP (T008B) | Vacante, candidat suivi : Geutan |
 | **Cybersécurité** | Analyste SOC, pentesteur, auditeur sécurité | Aucun | Fondamentaux de la cybersécurité, sécurité par conception, preuves de sécurité | Vacante, candidat suivi : Geutan |
@@ -92,7 +92,7 @@ Chaque chaire couvre une spécialité, rattachée à un ou plusieurs domaines d�
 ### 04 · École du Management, de la Finance et du Droit
 | Chaire | Domaine CITE-F | Métiers | Modules aujourd'hui | Séries à créer |
 |---|---|---|---|---|
-| **Management et Agile** | 0413, 0414, 0417 | Chef de projet, Scrum Master, Product Owner, manager, responsable marketing | B04-008A, B04-008B (fiches écrites), B04-008C1, C2 | Practical MBA (après le MBA de Nathan), marketing et ventes |
+| **Management et Agile** | 0413, 0414, 0417 | Chef de projet, Scrum Master, Product Owner, manager, responsable marketing | B04-008A, B04-008B (fiches écrites), B04-008C1, C2 | Parcours Practical MBA (`modules/ai-for-enterprises/practical-mba/README.md`), puis les modules tirés du MBA de Nathan |
 | **Finance et marchés** | 0411, 0412 | Comptable, analyste financier, gestionnaire de banque ou d'assurance | Aucun (B06-004A/B, IA pour la finance, sont empruntés au Numérique) | Comptabilité et fiscalité pratiques, finance d'entreprise |
 | **Droit des affaires et du numérique** | 0421 | Juriste d'entreprise, conseiller en conformité | Aucun | Droit des sociétés OHADA, protection des données, droit de l'IA |
 
