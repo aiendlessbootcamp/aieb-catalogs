@@ -9,6 +9,10 @@
 - **Une chaire ne se donne pas, elle s'assume après une preuve** (28 décembre 2026). Nathan tient la chaire IA ; les autres chaires restent vacantes tant qu'aucun candidat n'a fait sa preuve (voir « Le plan de validation des compétences »).
 - **Candidats suivis par Nathan** : Augustin Bakari pour les **Langues (anglais)** ; Geutan pour les **Réseaux** et la **cybersécurité** ; Maurice pour **Cloud et DevOps**. Geutan et Maurice viennent tous deux de la faculté des sciences informatiques de l'UDBL.
 - **Management, finance et droit restent une seule école** (domaine 04 de la CITE-F, d'où le code B04), avec **trois chaires** : Management et Agile, Finance et marchés, Droit des affaires et du numérique (28 décembre 2026).
+- **Nathan tient les chaires de l'École de l'Éducation** et dirige cette école, puisqu'il travaille chaque jour sur AIEB ; il prendra aussi la chaire **Technologies financières** en 2027, avec Oro Fintech et les bancs d'essai de trading du Labs (28 décembre 2026).
+- **John** est candidat suivi pour la chaire **Produit numérique et expérience utilisateur** : ingénierie logicielle à la faculté des sciences informatiques de l'UDBL, spécialisé en design UI/UX (Figma, Tailwind) comme webmaster (28 décembre 2026).
+- **AIEB fonctionne comme une entreprise tech** : les écoles sont ses branches par domaine, les chaires ses **départements de R&D**. Chaque chaire offre des **services au public, aux entreprises et aux gouvernements**, et **contribue à la recherche**. Un responsable d'école ou de chaire est donc **un scientifique qui pratique la méthode scientifique et publie régulièrement** dans son domaine, comme Nathan avec AI Agentic Labs (28 décembre 2026). Voir « Chaque chaire, un département de R&D ».
+- La chaire **Arts visuels, design et médias** développe ses premiers modules dès maintenant, avec les praticiens proposés par Nathan (voir `modules/arts-languages/c02-visual-arts-design-media/README.md`).
 - L'École de l'Éducation fait une **veille sur le Levitt Lab**, à partir de sa conversation avec le responsable de l'éducation de Google que Nathan a aimée ([vidéo](https://youtu.be/U-7THjkQdbg)).
 - Les chaires et les mentors sont des **praticiens avérés** (GDE, master, instructeur Cisco agréé, doctorat…), avec des contenus fondés sur la recherche, en vue de l'agrément du ministère de l'Enseignement supérieur (fil de la plateforme, même jour).
 
@@ -53,9 +57,9 @@ Domaine CITE-F 06 (technologies de l'information et de la communication). Chaque
 | **Cybersécurité** | Analyste SOC, pentesteur, auditeur sécurité | Aucun | Fondamentaux de la cybersécurité, sécurité par conception, preuves de sécurité | Vacante, candidat suivi : Geutan |
 | **Cloud et DevOps** | Ingénieur cloud, ingénieur DevOps, SRE | Aucun | Cloud (Google Cloud, AWS), conteneurs et CI/CD | Vacante, candidat suivi : Maurice |
 | **Ingénierie des données** | Ingénieur des données, administrateur de bases de données, analyste BI | Aucun | Bases de données, pipelines de données, tableaux de bord | À pourvoir |
-| **Produit numérique et expérience utilisateur** | Product manager, designer UX/UI | Aucun | Conception d'interfaces, Agentic UX | À pourvoir |
+| **Produit numérique et expérience utilisateur** | Product manager, designer UX/UI | Aucun | Conception d'interfaces, Agentic UX | Vacante, candidat suivi : John |
 | **Systèmes embarqués, objets connectés et robotique** | Technicien IoT, roboticien | Aucun | Objets connectés, robotique (en lien avec l'Ingénierie) | À pourvoir |
-| **Technologies financières** | Développeur fintech, analyste en paiements numériques | Aucun | Paiements numériques, monnaie mobile, finance décentralisée | À pourvoir |
+| **Technologies financières** | Développeur fintech, analyste en paiements numériques | Aucun | Paiements numériques, monnaie mobile, finance décentralisée | Nathan, à partir de 2027 |
 
 Les compétences numériques de base (bureautique, usage d'internet) vont à l'École des Compétences essentielles.
 
@@ -119,7 +123,11 @@ Voir « Les spécialités de l'École du Numérique » : dix chaires.
 | **Santé animale** | 0841 | Auxiliaire d'élevage | Aucun | Seulement avec un partenaire vétérinaire agréé |
 
 ### 09 · École de la Santé et du Bien-être
-AIEB ne forme à **aucun acte de soin** : médecine, soins infirmiers et pharmacie demandent des écoles agréées. L'école forme les professionnels de santé et du social aux outils et à l'organisation.
+Au départ, l'école forme les professionnels de santé et du social aux outils et à l'organisation, et peut enseigner les **premiers secours** avec des formateurs certifiés. Former à des **actes de soin** reste possible plus tard, à quatre conditions, parce qu'un geste de soin mal appris met un patient en danger et qu'un certificat non reconnu ne donne pas le droit d'exercer :
+1. **Une autorisation de l'autorité qui encadre les formations de santé** en RD Congo (texte et ministère compétent à vérifier avant tout engagement) ;
+2. **Un partenariat avec un établissement agréé** (école de santé ou hôpital) pour les stages cliniques supervisés ;
+3. **Des formateurs qui sont des professionnels de santé en exercice**, inscrits à leur ordre ;
+4. **Une validation des gestes sous leur supervision**, avec un certificat co-signé par le partenaire agréé.
 
 | Chaire | Domaine CITE-F | Métiers | Modules aujourd'hui | Séries à créer |
 |---|---|---|---|---|
@@ -149,6 +157,29 @@ Programme par public, à concevoir avec Wedaya (catégorie Éducation, série E2
 | **Préparation au mariage** | Conseiller conjugal, responsable de pastorale familiale | Aucun | Célibataires, fiancés |
 | **Vie de couple et famille** | Conseiller conjugal, médiateur familial | Aucun | Couples, mariés, parents |
 | **Restauration et nouveau départ** | Conseiller, accompagnateur | Aucun | Personnes séparées ou divorcées |
+
+## Chaque chaire, un département de R&D
+AIEB fonctionne comme une entreprise tech : chaque école est une branche par domaine, chaque chaire un département de R&D. Une chaire a donc trois lignes de services et un axe de recherche.
+
+| Pour qui | Ce que la chaire offre |
+|---|---|
+| **Le public** | Modules et cohortes, ateliers (type P), tests de niveau, certificats, contenus gratuits pour se lancer |
+| **Les entreprises** | Formation sur mesure des équipes, accompagnement d'un projet réel en Agile DSR, audit et conseil, outils et prototypes développés par la chaire |
+| **Les gouvernements et institutions** | Formation des agents publics, études et notes de politique publique, solutions pour un service public, appui aux universités (accompagnement de mémoires, programmes) |
+| **La recherche** | Un axe de recherche par chaire, conduit avec la Design Science Research ; les projets des cohortes peuvent nourrir la recherche avec l'accord écrit des apprenants ; publications, jeux de données et logiciels ouverts |
+
+Exemples pour les chaires ouvertes ou qui ont un candidat :
+
+| Chaire | Public | Entreprises | Gouvernements et institutions | Axe de recherche |
+|---|---|---|---|---|
+| IA et science des données (Nathan) | Modules T06, ateliers | Projets d'IA appliquée, audit de données | Formation des agents à l'IA | IA agentique et modèles du monde, avec AI Agentic Labs |
+| Technologies financières (Nathan, 2027) | Modules de paiement numérique | Intégration de paiements, conformité | Inclusion financière, monnaie mobile | Bancs d'essai de trading, plateformes fintech (Oro Fintech) |
+| Réseaux et Cybersécurité (candidat Geutan) | CCNA, test de niveau | Audit réseau et sécurité | Sécurité des réseaux publics | Sécurité prouvée mathématiquement |
+| Cloud et DevOps (candidat Maurice) | Modules cloud | Migration et automatisation | Hébergement souverain des données publiques | Coûts et fiabilité du cloud en Afrique centrale |
+| Produit numérique et UX (candidat John) | Modules UI/UX | Conception d'interfaces, tests d'utilisabilité | Accessibilité des services publics en ligne | Interfaces pour agents (Agentic UX) |
+| Langues (candidat Augustin) | Anglais E02-006 | Anglais des affaires | Formation linguistique des agents | **Enseigner et apprendre facilement les langues locales de la RD Congo** avec la technologie (idée de Nathan) |
+| Arts visuels, design et médias | Photo, vidéo, design, mode | Identité visuelle, contenus, tenues | Valorisation du patrimoine | Techniques textiles traditionnelles et création assistée par l'IA |
+| Éducation (Nathan) | E01-001A, E01-002A | Formation des formateurs internes | Appui aux universités, accompagnement de mémoires | Agile DSR appliquée à l'enseignement, avec veille sur le Levitt Lab |
 
 ## Les catégories
 La lettre du code reste la clé du prix. On garde les catégories existantes et on en ajoute une par grand domaine nouveau, quand l'école ouvre :
@@ -246,6 +277,7 @@ flowchart LR
 ## Les profils pour tenir une chaire
 
 ### Le socle commun
+- **Scientifique et chercheur qui publie** (responsables d'école et de chaire) : maîtrise de la méthode scientifique, publications régulières dans le domaine (articles, prépublications, jeux de données, logiciels ouverts), capacité à mener un programme de R&D. Un formateur ou un mentor n'a pas besoin de publier ; il peut le devenir en suivant ce chemin.
 - **Praticien avéré** dans la spécialité, avec des titres vérifiables (lien public de vérification, ou copie du diplôme gardée dans le Drive privé) : le métier s'apprend auprès de ceux qui l'exercent.
 - **Pratique réelle de l'Agile** (Scrum ou Kanban) : compétence obligatoire au recrutement chez AIEB.
 - **Connaissance de la Design Science Research** et de l'accompagnement orienté projet, comme dans ES001A.
@@ -284,7 +316,7 @@ Pour Augustin, Geutan et Maurice, candidats suivis, on rassemble leurs titres da
 | 1 | **Preuve de métier** | Titres vérifiés (lien public ou diplôme au Drive privé) et une réalisation concrète de la spécialité, présentée en revue | Nathan |
 | 2 | **Formateur à l'essai** | Test de recrutement par rôle réussi, puis une cohorte co-animée avec un formateur confirmé, au format commun (5 ateliers, projets DSR) | Formateur confirmé, puis Nathan |
 | 3 | **Formateur confirmé** | Trois cohortes menées seul, avec les mesures de la plateforme : projets d'apprenants validés en revue, assiduité, retours des apprenants, respect du format | Conseil académique |
-| 4 | **Preuve de conception** | Une fiche de module écrite ou refondue, fondée sur des sources publiques citées, validée par le conseil | Conseil académique |
+| 4 | **Preuve de conception et de recherche** | Une fiche de module écrite ou refondue, fondée sur des sources publiques citées, et des publications dans le domaine (nombre et rythme à fixer par Nathan), plus un programme de R&D pour la chaire, validés par le conseil | Conseil académique |
 | 5 | **Preuve financière** | Le modèle de la finance montre que la chaire tient avec ce responsable | Finance (Merveille) |
 | 6 | **Responsable de chaire** | Nomination par Nathan, annexe Chaire au contrat, revue de la chaire chaque année | Nathan |
 
@@ -318,14 +350,14 @@ Ils restent à l'**École du Numérique**, chaire **IA appliquée aux métiers**
 ### 3. Qui tient chaque école et chaque chaire
 | École | Responsable d'école | Chaires et responsables |
 |---|---|---|
-| Numérique | Nathan | IA et science des données, IA appliquée : Nathan · Ingénierie logicielle agentique : vacante · Réseaux et infrastructures, Cybersécurité : vacantes, candidat suivi Geutan · Cloud et DevOps : vacante, candidat suivi Maurice |
+| Numérique | Nathan | IA et science des données, IA appliquée : Nathan · Technologies financières : Nathan à partir de 2027 · Ingénierie logicielle agentique : vacante · Réseaux et infrastructures, Cybersécurité : vacantes, candidat suivi Geutan · Cloud et DevOps : vacante, candidat suivi Maurice · Produit numérique et UX : vacante, candidat suivi John |
 | Management, Finance et Droit | Direction (Nathan) | Management et Agile : vacante (Nathan anime la série B04-008 ; Practical MBA après son MBA) · Finance et marchés : vacante · Droit des affaires et du numérique : vacante |
-| Arts, Lettres et Langues | Direction (Nathan) | Langues (anglais) : vacante, candidat suivi Augustin · Arts visuels, Musique, Humanités : vacantes |
-| Éducation | Direction (Nathan) | Recherche et mémoires (E01-S001A) : vacante · IA pour l'éducation : vacante · Formation des formateurs et mentors : vacante |
+| Arts, Lettres et Langues | Direction (Nathan) | Langues (anglais) : vacante, candidat suivi Augustin · Arts visuels, design et médias : vacante, sept praticiens proposés par Nathan · Musique, Humanités : vacantes |
+| Éducation | Nathan | IA pour l'éducation, Formation des formateurs et mentors, Recherche et mémoires (E01-S001A) : Nathan |
 | Écoles candidates (00, 03, 05, 07, 08, 09, 10) | Direction (Nathan) | Toutes vacantes, voir « Les chaires de chaque école » |
 | Mariage | À pourvoir (Nathan porte le cadrage avec Wedaya) | Préparation au mariage, Vie de couple et famille, Restauration et nouveau départ : à pourvoir |
 
-Seule la chaire IA est tenue (par Nathan). Une chaire vacante est **portée par la Direction** : Nathan garde la validation de ses modules et de ses cohortes, sans être nommé responsable. Chaque chaire vacante a un profil vivant ouvert et, quand il existe, un candidat suivi qui avance dans le plan de validation. Un même responsable peut tenir plusieurs chaires s'il a fait la preuve pour chacune.
+Nathan tient les chaires IA et celles de l'École de l'Éducation (Technologies financières en 2027). Une chaire vacante est **portée par la Direction** : Nathan garde la validation de ses modules et de ses cohortes, sans être nommé responsable. Chaque chaire vacante a un profil vivant ouvert et, quand il existe, un candidat suivi qui avance dans le plan de validation. Un même responsable peut tenir plusieurs chaires s'il a fait la preuve pour chacune.
 
 ### 4. Rythme du conseil académique
 - **Toutes les deux semaines**, au rythme des sprints, en court : la revue de chaque chaire remonte au conseil.
