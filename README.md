@@ -26,9 +26,10 @@ Nos parcours d'apprentissage sont structurés en trois piliers fondamentaux :
 - b004-ai-for-finances : Intelligence artificielle appliquée à la gestion financière et comptable
 - b007-agentic-software-engineering : Transformation de l'ingénierie logicielle par les agents intelligents
 - b008-agile : Série Agile (B04-008A Gestion de projet Agile, B04-008B Développement logiciel Agile ; B04-008C1 et C2 à écrire), 150 $ par module, 20 h et 2 crédits
+- Écoles (révision du 29 décembre 2026) : un dossier par école au nom anglais complet (`foundational-skills`, `education`, `arts-humanities-languages`, `social-sciences-media-information`, `management-finance-law`, `sciences-mathematics`, `digital-technology`, `engineering-industry-construction`, `agriculture-environment`, `health-wellbeing`, `services`, `marriage-family`, `sports`), avec une page par chaire et ses premiers modules
 - digital : École du Numérique, dix chaires ouvertes et 25 nouveaux modules (T06-009A à T06-027A, B06-012A à B06-014A, T06-008B1 et B2), v0.1 à relire
 - practical-mba : parcours Practical MBA pour dirigeants (B06-001A, B06-004A, puis B06-009A marketing, B06-010A relation client, B06-011A organisation du dirigeant), 150 $ par module, 20 h et 2 crédits, v0.1 à relire
-- sciences/n05-mathematics-statistics : chaire Mathématiques et statistiques (Nathan), séries N05-001A Mathématiques pour l'IA, N05-002A Statistiques appliquées, N05-003A Preuves formelles avec Lean, v0.1 à relire, prix de la catégorie N à fixer
+- sciences-mathematics/m05-mathematics-statistics : chaire Mathématiques et statistiques (Nathan), séries M05-001A Mathématiques pour l'IA, M05-002A Statistiques appliquées, M05-003A Preuves formelles avec Lean, v0.1 à relire, prix de la catégorie N à fixer
 
 #### Piliers Éducation (ai-for-education)
 - e001-ai-for-educators : Intégration de l'intelligence artificielle pour les enseignants et formateurs
