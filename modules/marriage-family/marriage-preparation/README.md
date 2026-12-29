@@ -2,7 +2,7 @@
 
 > **Responsable :** vacante ; personne pressentie : Lumière Nsungu Elamba (Andrew Wommack Afrique francophone). Modules à relire par Nathan ; aucun formateur ni date n'est fixé.
 
-> **Source** : *Formation à la vie du disciple et à l'évangélisation*, Andrew Wommack et Don W. Krow (2017), leçons 10 et 11, « Le mariage » (1re et 2e partie), dans le Drive de Nathan. Le livre autorise la reproduction **seulement si le matériel est mis à disposition gratuitement** : les modules s'appuient sur ces leçons sans les recopier, et le texte des leçons est remis aux apprenants gratuitement. Si un module est payant, il faut l'accord d'Andrew Wommack Ministries pour en reproduire le texte (à voir avec la personne pressentie, qui dirige leur bureau d'Afrique francophone).
+> **Source d'inspiration** : *Formation à la vie du disciple et à l'évangélisation*, Andrew Wommack et Don W. Krow (2017), leçons 10 et 11, « Le mariage », dans le Drive de Nathan. Décision de Nathan (29 décembre 2026) : **on ne copie rien** ; le livre sert seulement à voir à quoi ressemblent ces leçons, et AIEB écrit ses propres modules. Les fiches ci-dessous sont nos textes ; les passages bibliques cités sont donnés par leur référence.
 
 ## E20-008A1 — Le mariage, une idée de Dieu : s'attacher et aimer
 
