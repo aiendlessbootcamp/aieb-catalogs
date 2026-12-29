@@ -2,7 +2,7 @@
 
 > École des Arts, des Lettres et des Langues (domaine CITE-F 02, domaines détaillés 0211, 0212, 0213). Demande de Nathan du 28 décembre 2026 : « Qu'on se mette déjà à développer des modules pour la chaire Arts visuels, design et médias », avec des praticiens qualifiés qu'il a proposés. Aucun prix, aucune date et aucun formateur ne sont fixés tant que Nathan n'a pas validé.
 
-> Révision du 29 décembre 2026 : codes alignés sur la lettre **A** (arts, lettres et langues) ; Coupe et couture devient A02-012A et Pagne et textile A02-013A, car le numéro 006 reste celui de l'anglais. Les praticiens ci-dessous sont des **candidats suivis** de la chaire ; leurs coordonnées sont dans la mémoire Notion de Nathan, jamais dans Git. Le 29 décembre, Nathan a écrit « Clarisse » pour la couturière nommée Clara le 28 : à confirmer.
+> Révision du 29 décembre 2026 : codes alignés sur la lettre **A** (arts, lettres et langues) ; Coupe et couture devient A02-012A et Pagne et textile A02-013A, car le numéro 006 reste celui de l'anglais. Les praticiens ci-dessous sont des **candidats suivis** de la chaire ; leurs coordonnées sont dans la mémoire Notion de Nathan, jamais dans Git. Clara et « Clarisse » désignent la même personne (confirmé par Nathan le 29 décembre) ; le prénom à garder reste à préciser.
 
 ## Les praticiens proposés par Nathan
 Prénoms seulement dans Git ; coordonnées, diplômes et liens restent dans le dossier du personnel (Drive privé). Chacun entre à l'étape 0 du plan de validation (`schools/schools-and-chairs.md`) comme **candidat formateur**.
@@ -14,7 +14,7 @@ Prénoms seulement dans Git ; coordonnées, diplômes et liens restent dans le d
 | Jenifer | Graphiste, photographe, vidéaste, créatrice de contenu ; licence en design et multimédia (UDBL) | A02-003, A02-001, A02-002, A02-004 |
 | Laura | Modéliste, cheffe d'entreprise de mode, fabrique ses pagnes selon la technique ancestrale ; master en design textile (ISAMM) | A02-005, A02-013 |
 | Ange | Modéliste, cheffe d'entreprise de couture, tenues de cérémonie ; licence (ISAMM) | A02-005, A02-012 |
-| Clara | Modéliste et couturière, enseignante de coupe et couture | A02-012 |
+| Clara (Clarisse) | Modéliste et couturière, enseignante de coupe et couture | A02-012 |
 | Tina | Couturière expérimentée, ancienne enseignante, couture d'entreprise (uniformes, toges) | A02-012 |
 
 ## Les séries proposées
