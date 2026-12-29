@@ -1,4 +1,4 @@
-# Les écoles d'AIEB, leurs chaires et leurs modules
+# Les écoles d'AIEB, leurs chaires et leurs modules (v1.0)
 
 > Proposition v0.6 du 28 décembre 2026, à finaliser avec Nathan, puis à passer au fil de la plateforme pour la fin de sa conception. Demandes de Nathan du 27 décembre 2026 : organiser les écoles avec leurs chaires et leurs modules ; proposer l'organisation d'ensemble et les profils pour tenir une chaire ; couvrir l'ensemble des connaissances avec une approche pratique et un apprentissage par métier ; puis des propositions cohérentes sur les six points à discuter, les catégories élargies, plusieurs chaires par école, la boucle de recrutement et les spécialités de l'École du Numérique.
 > Idée d'origine : IDEA-20261216-0054-14. Chantier lié : [AIEB-CAT-001](../backlog/catalog-redesign-agile-dsr.md). Aucun prix ni aucune date ne change tant que Nathan n'a pas validé.
@@ -13,8 +13,126 @@
 - **John** est candidat suivi pour la chaire **Produit numérique et expérience utilisateur** : ingénierie logicielle à la faculté des sciences informatiques de l'UDBL, spécialisé en design UI/UX (Figma, Tailwind) comme webmaster (28 décembre 2026).
 - **AIEB fonctionne comme une entreprise tech** : les écoles sont ses branches par domaine, les chaires ses **départements de R&D**. Chaque chaire offre des **services au public, aux entreprises et aux gouvernements**, et **contribue à la recherche**. Un responsable d'école ou de chaire est donc **un scientifique qui pratique la méthode scientifique et publie régulièrement** dans son domaine, comme Nathan avec AI Agentic Labs (28 décembre 2026). Voir « Chaque chaire, un département de R&D ».
 - La chaire **Arts visuels, design et médias** développe ses premiers modules dès maintenant, avec les praticiens proposés par Nathan (voir `modules/arts-languages/c02-visual-arts-design-media/README.md`).
+- **Toutes les chaires de l'École du Numérique sont ouvertes**, avec les modules nécessaires par chaire (`modules/digital-technology/README.md`) ; le site sera mis à jour avec l'approche par écoles après la révision de Nathan (28 décembre 2026).
+- Chaires (28 décembre 2026, messages de Nathan) : **Finance et marchés**, candidats suivis Merveille en tête, puis Andy et Bitrice ; **Droit des affaires et du numérique**, Gracia, avocate d'AIEB, retenue par Nathan ; **Mathématiques et statistiques**, tenue par Nathan, qui enseigne les trois séries et démarre avec les chaires du Numérique ; **Physique et chimie**, Jonathan, candidat suivi. Coordonnées et diplômes restent hors de Git.
 - L'École de l'Éducation fait une **veille sur le Levitt Lab**, à partir de sa conversation avec le responsable de l'éducation de Google que Nathan a aimée ([vidéo](https://youtu.be/U-7THjkQdbg)).
 - Les chaires et les mentors sont des **praticiens avérés** (GDE, master, instructeur Cisco agréé, doctorat…), avec des contenus fondés sur la recherche, en vue de l'agrément du ministère de l'Enseignement supérieur (fil de la plateforme, même jour).
+
+## Révision de Nathan du 29 décembre 2026 (v1.0)
+Nathan a relu la v0.8 point par point. Ce qui n'est pas cité ici est validé tel quel. Cette section prime sur le reste du document là où ils diffèrent.
+
+### Ambition : former, équiper, qualifier, déployer
+AIEB ne fait pas un travail de complément : chaque école forme la nouvelle génération de professionnels de son domaine, l'équipe, la qualifie et la déploie pour résoudre des problèmes réels, d'abord localement. **Toutes les écoles démarrent maintenant** : là où un métier est réglementé, l'école commence par ce qu'AIEB sait déjà faire (outils, organisation, IA appliquée au métier), puis monte en quatre marches vers la formation complète. AIEB s'adresse au monde entier : contenus en français d'abord, traduits automatiquement dans les autres langues, cohortes possibles en d'autres langues avec la traduction orale en direct (voir plus bas).
+
+| Marche | Ce que l'école fait | Ce qu'il faut |
+|---|---|---|
+| 1. Outils et organisation | Former les professionnels déjà en exercice aux outils, à l'IA et à l'organisation | Ce qu'AIEB a déjà ; un responsable de chaire |
+| 2. Formation continue des professionnels | Modules de pratique pour des professionnels inscrits à leur ordre (exemple : premiers secours avec formateurs certifiés) | Des formateurs qui exercent le métier et sont inscrits à leur ordre |
+| 3. Formation initiale en partenariat | Le parcours complet d'un métier réglementé, co-signé avec une école ou une faculté agréée qui délivre le diplôme | Convention avec un établissement agréé, stages encadrés, programme validé par l'établissement |
+| 4. Établissement agréé AIEB | AIEB délivre lui-même le diplôme du métier | Agrément du ministère compétent, structure juridique, locaux et laboratoires, corps enseignant permanent qualifié, terrains de stage |
+
+### École de la santé : le chemin vers une école agréée
+En RD Congo, les métiers de soin s'apprennent dans des établissements reconnus par l'État : facultés de médecine et Instituts supérieurs des techniques médicales (ISTM), inscrits au registre du ministère de l'Enseignement supérieur et universitaire (ESURSI), qui publie la liste des établissements agréés. Un établissement privé n'ouvre qu'après un agrément par arrêté de ce ministère, sur dossier. Les critères exacts (textes, dossier, délais) sont à vérifier avec Gracia avant tout engagement ; ils rejoignent le chantier de légalisation d'AIEB.
+
+**Recruter des médecins inscrits à l'ordre et en exercice aide, et c'est même nécessaire** : ce sont eux qui enseigneront les gestes et encadreront les stages, et le dossier d'agrément demande un corps enseignant qualifié. Mais cela ne suffit pas seul : il faut aussi la convention avec un hôpital pour les stages, des locaux et laboratoires équipés, un programme conforme et l'agrément. Plan proposé :
+1. **Maintenant** : marche 1 (H09-001A à H09-004A) et premiers secours (H09-003A) avec des formateurs certifiés.
+2. **2027** : recruter un médecin et un infirmier en exercice comme candidats aux chaires ; signer une convention avec un ISTM ou un hôpital de Lubumbashi.
+3. **Ensuite** : parcours de formation initiale co-signés (marche 3), puis dossier d'agrément d'un institut AIEB (marche 4).
+
+Le même chemin vaut pour les autres métiers réglementés : droit (barreau), architecture, enseignement, santé animale (vétérinaires).
+
+### Noms des écoles et des dossiers
+Les écoles sont **nommées en anglais**, comme les titres des modules sur les certificats ; les contenus restent en français d'abord. Le nom français suit la langue de l'apprenant. Les dossiers portent l'intitulé complet en anglais.
+
+| N° | Nom officiel | Nom français | Lettre | Dossier |
+|---|---|---|---|---|
+| 00 | School of Foundational Skills | École des compétences essentielles | F | `foundational-skills` |
+| 01 | School of Education | École de l'éducation | E | `education` |
+| 02 | School of Arts, Humanities and Languages | École des arts, des lettres et des langues | A | `arts-humanities-languages` |
+| 03 | School of Social Sciences, Media and Information | École des sciences sociales, des médias et de l'information | S | `social-sciences-media-information` |
+| 04 | School of Management, Finance and Law | École du management, de la finance et du droit | B | `management-finance-law` |
+| 05 | School of Sciences and Mathematics | École des sciences et des mathématiques | M | `sciences-mathematics` |
+| 06 | School of Digital Technology | École des technologies du numérique | T | `digital-technology` |
+| 07 | School of Engineering, Industry and Construction | École de l'ingénierie, de l'industrie et de la construction | I | `engineering-industry-construction` |
+| 08 | School of Agriculture and Environment | École de l'agriculture et de l'environnement | G | `agriculture-environment` |
+| 09 | School of Health and Wellbeing | École de la santé et du bien-être | H | `health-wellbeing` |
+| 10 | School of Services | École des services | V | `services` |
+| 20 | School of Marriage and Family | École du mariage et de la famille | E | `marriage-family` |
+| 21 | School of Sports | École des sports | P | `sports` |
+| 22 | School of Music (prévue) | École de musique | A | d'abord la chaire `music-performing-arts` de l'école 02 |
+
+Les anciens dossiers `ai-technical`, `ai-for-enterprises` et `ai-for-education` gardent leur nom pour ne pas casser les liens ; ils rejoindront leur école quand la plateforme portera le catalogue.
+
+### Lettres et prix des catégories
+La lettre est la clé du prix et rappelle l'intitulé (M pour mathématiques, H pour health). **Toutes les nouvelles catégories sont à 120 $ pour commencer.** Chaque catégorie a ses services, notés par un **S** après la lettre (comme ES pour l'accompagnement de mémoire).
+
+| Lettre | Catégorie | Prix | Services |
+|---|---|---|---|
+| T | Technology (numérique) | 120 $ | TS : accompagnement de projets techniques, audit de données |
+| B | Business (management, finance, droit) | 150 $ | BS : accompagnement de dirigeants, conseil |
+| E | Education (éducation, mariage et famille) | 120 $ | ES : accompagnement de mémoire (E01-S001A), conseil conjugal |
+| A | Arts, Humanities and Languages | 120 $ | AS : identité visuelle, traduction et interprétation |
+| S | Social Sciences, Media and Information | 120 $ | SS : enquêtes, gestion de communautés |
+| M | Mathematics and Sciences | 120 $ | MS : analyses statistiques, preuves formelles |
+| I | Industry and Engineering | 120 $ | IS : études techniques, devis de chantier |
+| G | Green (agriculture, environnement) | 120 $ | GS : appui aux exploitations, suivi environnemental |
+| H | Health and Wellbeing | 120 $ | HS : organisation des structures de santé, premiers secours en entreprise |
+| V | serVices (événements, tourisme, logistique, HSE) | 120 $ | VS : organisation d'événements, audit logistique, audit HSE |
+| F | Foundational Skills | 120 $ | FS : remise à niveau sur mesure |
+| P | Physical education and sports | 120 $ | PS : préparation physique, gestion de clubs |
+| W | Workshops : ateliers tirés de papiers de recherche et de livres | **30 $** | — |
+
+Une ancienne lettre proposée change : C devient **A**, N devient **M**, K devient **F**. L'anglais devient A02-006A1 à A02-006C2 et *Everyone Can Cook AI* devient **W06-001A** (catégorie W, 30 $) ; le type P (Paper) disparaît, puisque les ateliers ont leur catégorie. Les anciens codes restent des alias.
+
+### Nouvelles écoles et nouveaux métiers
+La liste de l'UNESCO date de 2013 : AIEB ajoute des écoles propres (numéros à partir de 20) et range chaque métier avéré dans une chaire.
+- **School of Sports (21)** : chaires Football, Basketball et sports collectifs, Athlétisme et sports individuels, Préparation physique et sport-santé, Management du sport et e-sport.
+- **School of Music (22)** : d'abord la chaire Musique et arts de la scène de l'école 02 ; elle devient une école quand AIEB a son studio moderne ou un partenaire, avec l'objectif d'une grande école de musique à Lubumbashi.
+- **Métiers récents**, chacun rattaché à une chaire :
+
+| Métier | Chaire | Module |
+|---|---|---|
+| Community manager, social media manager | Journalisme, communication et médias numériques (candidate suivie Grace) | S03-005A |
+| Influenceur, créateur de contenu, podcasteur, streamer | Journalisme, communication et médias numériques | S03-006A, A02-004A |
+| Vidéaste, monteur, photographe | Arts visuels, design et médias | A02-001A, A02-002A |
+| Designer UI/UX, UX writer | Produit numérique et UX | T06-022A, T06-023A |
+| Ingénieur d'agents d'IA, annotateur de données | IA et science des données | T06-011A, T06-001A |
+| Vendeur en ligne (e-commerce) | Management et Agile (Practical MBA) | B06-009A, B06-010A |
+| Installateur solaire | Génie électrique, énergie et automatisme | I07-001A |
+| Pilote de drone (agriculture, chantiers) | Agriculture et agrobusiness | G08-002A |
+| Joueur et organisateur d'e-sport | Management du sport et e-sport | P21-004A |
+
+AIEB sert aussi de lieu de cadrage pour repérer et faire grandir les talents : le test de niveau et le cadrage gratuit orientent chacun vers son école.
+
+### Responsables et candidats (29 décembre 2026)
+- **Nathan tient** : la chaire IA et science des données, les chaires de l'École de l'éducation, la chaire Mathématiques et statistiques, la chaire **Management et Agile**, et Technologies financières en 2027. C'est un cumul de départ : ensuite, une personne tient une chaire, deux ou trois au plus, pour la faire vivre (management, recherche, publications).
+- **Candidats suivis**, qui avancent dans le plan de validation : Augustin (langues, anglais), Geutan (réseaux, cybersécurité), Maurice (cloud et DevOps), John (produit et UX), Merveille, Andy et Bitrice (finance), Jonathan (physique et chimie), **Isaac Muzala** (architecture, bâtiment et génie civil ; architecte, entreprise Iceberg Building), **Isaac, Jenifer, Clarisse, Tina, Laura, Ange et Eliézer** (arts visuels), **Priscille** (événementiel), **Christ** (transport et logistique ; responsable logistique), **Grace** (community et social media ; licence en communication, master en cours), et pour l'École du mariage, **Lumière Nsungu Elamba** (directrice du bureau Andrew Wommack Afrique francophone, Kinshasa). Gracia est retenue pour le droit.
+- Geutan **n'est pas inscrit** à l'accompagnement ES001A : il a seulement le cadrage gratuit.
+- Les coordonnées des candidats sont dans la mémoire Notion de Nathan, jamais dans Git ni sur le site.
+
+### Gouvernance : ce qui change
+| Décision | Règle de Nathan |
+|---|---|
+| Créer un module ou changer une fiche | Seulement après un cycle d'Action DSR qui montre que le changement est nécessaire |
+| Choisir le formateur d'un module | Proposé par le responsable de chaire, avec la preuve financière, et **validé par le conseil académique** pour éviter les choix par familiarité. Chaque candidat passe par le **portail de recrutement** et les portes de validation du rôle visé ; exception seulement sur invitation de Nathan ou du conseil. Nathan s'entretient, autant que possible, avec chaque formateur avant de confirmer son poste |
+| Délivrer un certificat | Le **responsable de chaire, en accord avec le responsable d'école** ; jamais le formateur. Plus tard, des cérémonies de remise de diplômes, d'abord pour les programmes de plusieurs modules comme le Practical MBA |
+| Revue d'une chaire | Chaque année, nourrie par les revues de deux semaines (Agile et Action DSR), les mesures des cohortes et celles de Lora |
+
+- **Recrutement surveillé** : la boucle signale les alumni qualifiés pour un module. Si un alumni est presque prêt (par exemple un ingénieur logiciel pour animer l'IA pour la finance), elle prévient la RH et le conseil académique pour l'aider à se mettre à jour.
+- **Demande et recrutement** : avec la plateforme, le remplissage des cohortes est intelligent ; une forte demande pour un module accélère la recherche de formateurs.
+- **Avantages** : les personnes sous contrat permanent (responsables d'école et de chaire, équipes transverses, formateurs en CDI) ont accès aux modules du bootcamp comme avantage de leur rôle. Les formateurs payés au module, libres d'animer ailleurs (comme celui de l'anglais), reçoivent un module en bonus par module animé, comme les mentors.
+- **Publier** n'est pas exigé d'un formateur ou d'un mentor, mais c'est un atout, et ce le sera de plus en plus.
+- **Le métier s'apprend auprès de ceux qui l'exercent** : un argument de vente pour la présentation des écoles et des modules.
+- **Parcours recomposés** : les chaires empruntent les modules des autres écoles, et Lora pourra proposer à chacun un parcours composé selon ses besoins.
+- **Équipes transverses** : avec la croissance, chaque école aura ses propres réseaux sociaux (exemple : *AIEB School of Digital Technology*).
+
+### Versions et certificats
+- **Versions des modules en SemVer** (proposé) : **majeure** quand le projet, les ateliers ou l'évaluation changent sans changer les acquis visés (un changement d'acquis crée toujours un nouveau niveau ou une nouvelle série) ; **mineure** pour un contenu ajouté ou mis à jour ; **corrective** pour une coquille ou un lien. Exemple : B04-008A v1.2.0.
+- **Vérification d'un certificat** : le scan affiche les mêmes détails que le certificat (titres des ateliers compris) pour la **version passée**. Les versions mineures et correctives qui suivent peuvent être attribuées au détenteur ; une version majeure renvoie toujours à la version passée.
+- **Outil** : je recommande de **construire le certificat dans la plateforme**, avec Certifier en relais tant qu'elle n'existe pas : le certificat versionné, le scan qui renvoie à la version passée et la souveraineté des données demandent un outil interne. Le modèle de certificat sera refait, plus sobre (exemple : Udacity), en gardant les titres des ateliers.
+
+### Cohortes dans d'autres langues
+Google Meet traduit la parole en direct dans **63 langues** depuis octobre 2026, avec détection automatique ; chacun entend la traduction dans sa langue. La fonction est incluse dans Google AI Pro et Ultra, et dans Workspace Business Standard ou Plus. La page de Google ne donne pas la liste des langues : vérifier le français, l'espagnol, le swahili et le lingala avant d'annoncer une cohorte. Je ne connais pas d'outil de réunion de Claude qui traduise la parole en direct.
 
 ## Le principe
 - **La carte des écoles suit une classification reconnue** : les 11 grands domaines de la classification de l'UNESCO (CITE-F 2013, en anglais ISCED-F 2013). AIEB couvre ainsi tout le savoir sans rien inventer, et ses certificats se rattachent à un cadre que connaissent universités, employeurs et ministères.
@@ -33,7 +151,7 @@
 | 02 | **École des Arts, des Lettres et des Langues** | Langues · Arts visuels, design et médias · Musique et arts de la scène · Humanités | Enseignant de langue, interprète, graphiste, photographe, vidéaste | E006A1 à E006C2 | Ouverte (chaire des Langues) |
 | 01 | **École de l'Éducation** | IA pour l'éducation · Formation des formateurs et mentors · Recherche et mémoires | Enseignant, formateur, ingénieur pédagogique, directeur de mémoires | E001A, E002 (fiche à écrire), ES001A | À ouvrir |
 | — | **École du Mariage** (école propre à AIEB, proche des domaines 09 et 02) | Préparation au mariage · Vie de couple et famille · Restauration et nouveau départ | Conseiller conjugal, responsable de pastorale familiale | E008A… (à concevoir, avec Wedaya) | À concevoir |
-| 05 | **École des Sciences et des Mathématiques** | Mathématiques et statistiques · Physique et chimie · Sciences de la vie et de l'environnement | Analyste, enseignant de sciences, vulgarisateur | Aucun | Candidate |
+| 05 | **École des Sciences et des Mathématiques** | Mathématiques et statistiques · Physique et chimie · Sciences de la vie et de l'environnement | Analyste, enseignant de sciences, vulgarisateur | Séries M05-001 à M05-003 en préparation | Ouvre avec la chaire Mathématiques et statistiques (Nathan) |
 | 03 | **École des Sciences sociales et des Médias** | Économie et politiques publiques · Psychologie et sociologie · Journalisme et communication · Information et archives numériques | Journaliste, chargé de communication, économiste | Aucun | Candidate |
 | 07 | **École de l'Ingénierie et de la Construction** | Génie électrique, énergie et automatisme · Génie mécanique et maintenance · Mines, procédés et transformation · Architecture, bâtiment et génie civil | Technicien, ingénieur de maintenance, conducteur de travaux | Aucun | Candidate |
 | 08 | **École de l'Agriculture et de l'Environnement** | Agriculture et agrobusiness · Forêts et environnement · Pêche et aquaculture · Santé animale | Agronome, technicien agricole, gestionnaire de l'environnement | Aucun | Candidate |
@@ -45,8 +163,10 @@ ES001A rejoint l'École de l'Éducation (chaire Recherche et mémoires) : l'acco
 
 **Ordre d'ouverture** : Numérique et la chaire des Langues d'abord (modules existants), puis Management avec B008, puis Éducation et Mariage ; les candidates ensuite, chacune quand une chaire et une demande sont là.
 
-## Les spécialités de l'École du Numérique
+## Les spécialités de l'École des technologies du numérique (School of Digital Technology)
 Domaine CITE-F 06 (technologies de l'information et de la communication). Chaque spécialité est une chaire possible ; deux spécialités proches peuvent partager une chaire au départ.
+
+**Les dix chaires sont ouvertes** (décision de Nathan du 28 décembre 2026) : chacune a sa liste de modules dans `modules/digital-technology/README.md` (25 nouveaux modules, à relire). Ouvrir une chaire ne nomme pas son responsable : les chaires vacantes restent portées par la Direction jusqu'à la preuve du plan de validation.
 
 | Spécialité (chaire) | Exemples de métiers | Modules aujourd'hui | Séries à créer | Responsable |
 |---|---|---|---|---|
@@ -93,14 +213,14 @@ Chaque chaire couvre une spécialité, rattachée à un ou plusieurs domaines d�
 | Chaire | Domaine CITE-F | Métiers | Modules aujourd'hui | Séries à créer |
 |---|---|---|---|---|
 | **Management et Agile** | 0413, 0414, 0417 | Chef de projet, Scrum Master, Product Owner, manager, responsable marketing | B04-008A, B04-008B (fiches écrites), B04-008C1, C2 | Parcours Practical MBA (`modules/ai-for-enterprises/practical-mba/README.md`), puis les modules tirés du MBA de Nathan |
-| **Finance et marchés** | 0411, 0412 | Comptable, analyste financier, gestionnaire de banque ou d'assurance | Aucun (B06-004A/B, IA pour la finance, sont empruntés au Numérique) | Comptabilité et fiscalité pratiques, finance d'entreprise |
-| **Droit des affaires et du numérique** | 0421 | Juriste d'entreprise, conseiller en conformité | Aucun | Droit des sociétés OHADA, protection des données, droit de l'IA |
+| **Finance et marchés** | 0411, 0412 | Comptable, analyste financier, gestionnaire de banque ou d'assurance | Aucun (B06-004A/B, IA pour la finance, sont empruntés au Numérique) | Comptabilité et fiscalité pratiques, finance d'entreprise · *Candidats suivis : Merveille (finance d'AIEB), Andy (finance et comptabilité, comptable et auditeur), Bitrice (master en gestion et ingénierie financière, cabinet d'audit)* |
+| **Droit des affaires et du numérique** | 0421 | Juriste d'entreprise, conseiller en conformité | Aucun | Droit des sociétés OHADA, protection des données, droit de l'IA · *Retenue par Nathan : Gracia (licence en droit, avocate au barreau de Lubumbashi)* |
 
 ### 05 · École des Sciences et des Mathématiques
 | Chaire | Domaine CITE-F | Métiers | Modules aujourd'hui | Séries à créer |
 |---|---|---|---|---|
-| **Mathématiques et statistiques** | 054 | Statisticien, analyste, enseignant de mathématiques | Aucun | Mathématiques pour l'IA, statistiques appliquées, preuves formelles (Lean) |
-| **Physique et chimie** | 053 | Technicien de laboratoire, enseignant de sciences | Aucun | Physique et chimie par la simulation |
+| **Mathématiques et statistiques** | 054 | Statisticien, analyste, enseignant de mathématiques | Aucun | **Nathan** tient la chaire. Trois séries : Mathématiques pour l'IA, Statistiques appliquées, Preuves formelles avec Lean (`modules/sciences-mathematics/m05-mathematics-statistics/README.md`) ; elle démarre avec les chaires du Numérique |
+| **Physique et chimie** | 053 | Technicien de laboratoire, enseignant de sciences | Aucun | Physique et chimie par la simulation, valorisation des déchets · *Candidat suivi : Jonathan (chimie, polytechnique de l'UNILU ; transformation des déchets plastiques en pavés durables)* |
 | **Sciences de la vie et de l'environnement** | 051, 052 | Biologiste, technicien de l'environnement | Aucun | Bio-informatique, suivi environnemental par les données |
 
 ### 06 · École du Numérique
@@ -182,25 +302,7 @@ Exemples pour les chaires ouvertes ou qui ont un candidat :
 | Éducation (Nathan) | E01-001A, E01-002A | Formation des formateurs internes | Appui aux universités, accompagnement de mémoires | Agile DSR appliquée à l'enseignement, avec veille sur le Levitt Lab |
 
 ## Les catégories
-La lettre du code reste la clé du prix. On garde les catégories existantes et on en ajoute une par grand domaine nouveau, quand l'école ouvre :
-
-| Lettre | Catégorie | Prix | Statut |
-|---|---|---|---|
-| T | Technique | 120 $ | Existante |
-| B | Business | 150 $ | Existante |
-| E | Éducation | 120 $ | Existante |
-| ES | Service éducatif (accompagnement) | 120 $ (ES001A) | Existante |
-| C | Création (arts, design, médias) | À fixer par Nathan | Proposée, avec la chaire des Arts visuels |
-| N | Sciences naturelles et mathématiques | À fixer par Nathan | Proposée, avec l'École des Sciences |
-| I | Ingénierie et construction | À fixer par Nathan | Proposée, avec l'École de l'Ingénierie |
-| G | Agriculture et environnement (green) | À fixer par Nathan | Proposée, avec l'École de l'Agriculture |
-| H | Santé et bien-être (health) | À fixer par Nathan | Proposée, avec l'École de la Santé |
-| V | Services (événementiel, tourisme, logistique) | À fixer par Nathan | Proposée, avec l'École des Services |
-| K | Compétences essentielles (key skills) | À fixer par Nathan | Proposée, avec l'École des Compétences essentielles |
-
-Règle de prix proposée pour une nouvelle catégorie : 120 $ quand le public est surtout fait de particuliers et d'étudiants, 150 $ quand il est surtout fait de professionnels et d'entreprises ; Nathan fixe le prix à l'ouverture.
-
-**Forme des codes** : voir « La nomenclature des codes », plus bas. Les tableaux de ce document gardent les codes actuels tant que Nathan n'a pas validé la nouvelle nomenclature.
+Voir « Lettres et prix des catégories » dans la révision du 29 décembre 2026, en haut du document : chaque lettre rappelle l'intitulé de sa catégorie, toutes les nouvelles catégories sont à 120 $, et chaque catégorie a ses services (lettre suivie de S).
 
 ## L'organisation d'ensemble
 
@@ -240,11 +342,11 @@ flowchart TB
 |---|---|---|---|
 | Ouvrir ou fermer une école ou une chaire | Conseil académique | Nathan | Toute l'équipe |
 | Nommer un responsable d'école ou de chaire | Nathan | Nathan, avec le modèle financier de la finance | Conseil académique |
-| Créer un module ou changer une fiche | Responsable de chaire | Conseil académique | Communication, opérations |
+| Créer un module ou changer une fiche | Responsable de chaire, après un cycle d'Action DSR | Conseil académique | Communication, opérations |
 | Prix d'un module | Règle par catégorie | Nathan (seulement pour une exception ou une nouvelle catégorie) | Finance, communication |
-| Choisir le formateur d'un module | Responsable de chaire | Responsable de chaire, avec la preuve financière de la finance | Opérations |
+| Choisir le formateur d'un module | Responsable de chaire | Conseil académique, avec la preuve financière de la finance, après le portail de recrutement ; entretien avec Nathan | Opérations |
 | Ouvrir une cohorte | Opérations | Responsable de chaire | Formateur, communication |
-| Délivrer un certificat | Formateur | Responsable de chaire | Apprenant |
+| Délivrer un certificat | Responsable de chaire | Responsable de chaire avec le responsable d'école | Apprenant, formateur |
 
 ## La boucle de recrutement
 Elle réunit ce qui existe déjà : le parcours de carrière validé le 2 décembre 2026 (alumni, mentor pair, mentor de série, formateur), l'idée de départ de garder les meilleurs diplômés pour animer les cohortes où ils se sont distingués, la règle des mentors (un module gratuit gagné par module animé), les RH agentiques du 27 décembre (profils vivants, tests par rôle, preuve financière avant chaque recrutement) et les profils de praticiens avérés du document d'architecture.
@@ -351,7 +453,7 @@ Ils restent à l'**École du Numérique**, chaire **IA appliquée aux métiers**
 | École | Responsable d'école | Chaires et responsables |
 |---|---|---|
 | Numérique | Nathan | IA et science des données, IA appliquée : Nathan · Technologies financières : Nathan à partir de 2027 · Ingénierie logicielle agentique : vacante · Réseaux et infrastructures, Cybersécurité : vacantes, candidat suivi Geutan · Cloud et DevOps : vacante, candidat suivi Maurice · Produit numérique et UX : vacante, candidat suivi John |
-| Management, Finance et Droit | Direction (Nathan) | Management et Agile : vacante (Nathan anime la série B04-008 ; Practical MBA après son MBA) · Finance et marchés : vacante · Droit des affaires et du numérique : vacante |
+| Management, Finance et Droit | Direction (Nathan) | Management et Agile : vacante (Nathan anime la série B04-008 ; Practical MBA après son MBA) · Finance et marchés : vacante, candidats suivis Merveille (en tête), Andy, Bitrice · Droit des affaires et du numérique : Gracia, retenue par Nathan |
 | Arts, Lettres et Langues | Direction (Nathan) | Langues (anglais) : vacante, candidat suivi Augustin · Arts visuels, design et médias : vacante, sept praticiens proposés par Nathan · Musique, Humanités : vacantes |
 | Éducation | Nathan | IA pour l'éducation, Formation des formateurs et mentors, Recherche et mémoires (E01-S001A) : Nathan |
 | Écoles candidates (00, 03, 05, 07, 08, 09, 10) | Direction (Nathan) | Toutes vacantes, voir « Les chaires de chaque école » |
@@ -394,7 +496,7 @@ Nathan, 28 décembre 2026 : « on peut retravailler cela aussi si c'est nécessa
 | Niveau | **A** fondamental, **B** intermédiaire, **C** avancé, comme les niveaux A, B et C du CECR | **A** |
 | Partie | Un chiffre, seulement quand un niveau se découpe en modules successifs (CCNA en trois parties, sous-niveaux A1 et A2 du CECR) | **1** |
 
-Exemples : **T06-008A1** est la première partie du CCNA ; **E02-006B2** est l'anglais B2 ; **E01-S001A** est l'accompagnement de mémoire ES001A.
+Exemples : **T06-008A1** est la première partie du CCNA ; **A02-006B2** est l'anglais B2 ; **E01-S001A** est l'accompagnement de mémoire ES001A.
 
 **Les cohortes** prennent le code du module, l'année et le mois du démarrage, puis une lettre d'ordre : **B04-008A-2702A** est la première cohorte de B04-008A qui démarre en février 2027. L'année vient avant le mois pour que les cohortes se rangent d'elles-mêmes dans l'ordre ; la cohorte ES001A 1226A garde son nom.
 
@@ -418,10 +520,10 @@ Les numéros de série actuels sont gardés pour que l'équipe et les anciens ap
 | B008A, B008B, B008C1, B008C2 | Série Agile (en préparation) | B04-008A, B04-008B, B04-008C1, B04-008C2 |
 | E001A | AI for Educators | E01-001A |
 | E002 | AI for Learners | E01-002A |
-| E006A1 à E006C2 | Anglais, du A1 au C2 | E02-006A1 à E02-006C2 |
+| E006A1 à E006C2 | Anglais, du A1 au C2 | A02-006A1 à A02-006C2 |
 | E008A… | École du Mariage (à concevoir) | E20-008A… |
 | ES001A | Accompagnement de mémoire | E01-S001A |
-| BWS001 | Everyone Can Cook AI | B06-P001A (École du Numérique, confirmée par Nathan) |
+| BWS001 | Everyone Can Cook AI | W06-001A (École des technologies du numérique, confirmée par Nathan ; catégorie W, 30 $) |
 
 **Mise en place** : les formulaires Tally portent les nouveaux codes depuis le 28 décembre 2026, et le site les affiche dès la fusion de sa PR #5. La plateforme les porte dès son lancement ; la boutique Fondeka garde les anciens codes jusqu'à la fin de son usage. Aucun certificat déjà délivré ne change.
 
